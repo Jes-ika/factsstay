@@ -70,9 +70,47 @@ export function buildLedger(originalText, simplifiedText) {
   const simpFree = [...simp];
 
   // pass 1: everything except time (time is reconciled globally below)
+  const QUARTER_MONTHS = {
+    1: ['jan', 'feb', 'mar'], 2: ['apr', 'may', 'jun'],
+    3: ['jul', 'aug', 'sep'], 4: ['oct', 'nov', 'dec'],
+  };
   for (const of_ of orig) {
     if (of_.cat === 'time') continue;
     let matchedIdx = -1;
+    // "Quarter 2" survives if the simplified text names any month of that quarter…
+    const q = of_.cat === 'date' && /^\s*q\.?\s?[1-4]\s*$|^\s*quarter\s*[1-4]\s*$/i.test(of_.raw)
+      ? of_.raw.match(/[1-4]/)[0] : null;
+    if (q) {
+      const months = QUARTER_MONTHS[q];
+      const qi = simpFree.findIndex(sf => sf.cat === 'date'
+        && months.some(m => sf.raw.toLowerCase().includes(m)));
+      if (qi >= 0) {
+        const sf = simpFree[qi];
+        simpFree.splice(qi, 1);
+        ledger.push({ tier: 'survived', cat: 'date', original: of_.raw, simplified: sf.raw });
+        continue;
+      }
+    }
+    // …and a month-name fact survives against a quarter token the other way
+    // ("November 2025" == "Quarter 4"), including inside ranges ("April–June")
+    const monthMatch = of_.cat === 'date' && !q
+      ? of_.raw.toLowerCase().match(/jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec/)
+      : null;
+    if (monthMatch) {
+      const mon = monthMatch[0];
+      const qOf = Object.entries(QUARTER_MONTHS).find(([, ms]) => ms.includes(mon))?.[0];
+      if (qOf) {
+        const qi = simpFree.findIndex(sf => sf.cat === 'date'
+          && /^\s*q\.?\s?[1-4]\s*$|^\s*quarter\s*[1-4]\s*$/i.test(sf.raw)
+          && sf.raw.match(/[1-4]/)?.[0] === qOf);
+        if (qi >= 0) {
+          const sf = simpFree[qi];
+          simpFree.splice(qi, 1);
+          ledger.push({ tier: 'survived', cat: 'date', original: of_.raw, simplified: sf.raw });
+          continue;
+        }
+      }
+    }
     for (let i = 0; i < simpFree.length; i++) {
       const sf = simpFree[i];
       if (sf.cat !== of_.cat) continue;
@@ -88,7 +126,10 @@ export function buildLedger(originalText, simplifiedText) {
       simpFree.splice(matchedIdx, 1);
       ledger.push({ tier: 'survived', cat: of_.cat, original: of_.raw, simplified: sf.raw });
     } else {
-      ledger.push({ tier: 'dropped', cat: of_.cat, original: of_.raw, simplified: null, desc: of_.desc, dateKey: of_.dateKey });
+      ledger.push({
+        tier: 'dropped', cat: of_.cat, original: of_.raw, simplified: null,
+        desc: of_.desc, dateKey: of_.dateKey, weak: Boolean(of_.weak),
+      });
     }
   }
 
@@ -152,7 +193,8 @@ export function buildLedger(originalText, simplifiedText) {
   const stats = {
     total: orig.length,
     survived: ledger.filter(l => l.tier === 'survived').length,
-    dropped: ledger.filter(l => l.tier === 'dropped').length,
+    dropped: ledger.filter(l => l.tier === 'dropped' && !l.weak).length,
+    weakDropped: ledger.filter(l => l.tier === 'dropped' && l.weak).length,
     changed: ledger.filter(l => l.tier === 'changed').length,
     added: ledger.filter(l => l.tier === 'added').length,
   };

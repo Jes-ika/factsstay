@@ -63,12 +63,15 @@ function dateKey(raw) {
   return null;
 }
 
-// dateKey compatibility: month-day equal, and years compatible (missing year
-// on one side is fine; different explicit years are not).
+// dateKey compatibility: exact month-day, years compatible when both present.
+// A month-year fact ("March 2016") matches only another month-year fact — it
+// cannot certify a specific day the original never stated (those surface as
+// CHANGED? for review instead).
 export function datesCompatible(a, b) {
   if (!a || !b) return false;
+  if (a.md.endsWith('-?') || b.md.endsWith('-?')) return a.md === b.md;
   if (a.md !== b.md) return false;
-  if (a.y && b.y) return a.y === b.y;
+  if (a.y && b.y && a.y !== b.y) return false;
   return true;
 }
 
@@ -86,7 +89,10 @@ export function extractFacts(text) {
       const before = text.slice(Math.max(0, start - 60), start).toLowerCase();
       const descWords = (before.match(/[a-z]+/g) ?? []).slice(-5).join(' ');
       const dk = cat === 'date' ? dateKey(raw) : null;
-      facts.push({ cat, raw, key, start, end: start + raw.length, desc: descWords, dateKey: dk });
+      // metadata-ish dates ("Date: 12 January 2026", "Ref: ...") are weak:
+      // losing them is not a parent-actionable loss, but they stay visible
+      const weak = cat === 'date' && /\b(date|ref|circular)\b/i.test(descWords);
+      facts.push({ cat, raw, key, start, end: start + raw.length, desc: descWords, dateKey: dk, weak });
     }
   }
   // order by position for highlighting

@@ -117,8 +117,8 @@ export default function App() {
               <thead><tr><th>Status</th><th>What</th><th>Original</th><th>Simplified</th></tr></thead>
               <tbody>
                 {result.ledger.map((l, i) => (
-                  <tr key={i} className={TIER_META[l.tier].cls}>
-                    <td className="tiercell">{TIER_META[l.tier].label}</td>
+                  <tr key={i} className={`${TIER_META[l.tier].cls}${l.weak ? ' weakrow' : ''}`}>
+                    <td className="tiercell">{TIER_META[l.tier].label}{l.weak ? ' (metadata)' : ''}</td>
                     <td className="catcell">{l.cat}</td>
                     <td>{l.original ?? '—'}</td>
                     <td>{l.simplified ?? '—'}</td>
@@ -126,7 +126,7 @@ export default function App() {
                 ))}
               </tbody>
             </table>
-            <p className="hint">{s.survived} kept · {s.dropped} missing · {s.changed} changed? · {s.added} added — "changed?" pairs are flagged for you to judge, never auto-merged.</p>
+            <p className="hint">{s.survived} kept · {s.dropped} missing · {s.changed} changed? · {s.added} added{s.weakDropped ? ` · ${s.weakDropped} metadata-only missing (shown, not counted)` : ''} — "changed?" pairs are flagged for you to judge, never auto-merged.</p>
           </section>
         </>
       )}

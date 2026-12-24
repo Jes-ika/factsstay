@@ -140,11 +140,18 @@ rates, and the two-arm baseline published as measured.
   extracted value; purely verbal softening is out of scope by design.
 - English in, English out. No translation.
 - Paste + .docx only; no PDF/OCR.
-- Two ledger-noise items per notice on clean pairs remain (circular meta-dates,
-  "Quarter 2" ↔ "April–June" cross-category paraphrases) — counted in the FA
-  number above, visible in the ledger, and the next thing we'd fix.
+- Metadata-style dates ("Date: …", "Ref: …") are still listed when missing but
+  marked **(metadata)** and not counted as losses; quarter↔month paraphrases
+  ("Quarter 2" ↔ "April–June 2026") match in both directions. Residual noise
+  on clean pairs: 0 false alarms across the 9-notice corpus.
+- A month-year original ("March 2016") cannot certify a specific day; the
+  ledger surfaces that as CHANGED? for review rather than silently accepting
+  the simplified version's day.
 - Seeded-corruption recall is measured on our own corruption generator; a
-  larger, independently authored corruption set would strengthen it.
+  larger, independently authored corruption set would strengthen it. (The
+  harness already paid for itself: during polish it caught a matcher
+  regression that had dropped value-alteration recall from 18/18 to 4/18 —
+  fixed and re-measured before deployment.)
 
 ## What we'd build next, if there were time
 
