@@ -36,7 +36,7 @@ cp .env.example .env        # add your z.ai API key (server-side only)
 npm run dev                 # http://localhost:3000  (vite, proxies /api to :3000)
 ```
 
-Deployed: *(link added at submission)* — paste a notice, press
+Deployed: **[factsstay.vercel.app](https://factsstay.vercel.app)** — paste a notice, press
 **Simplify + verify**, read the ledger. `Verify a simplification I already
 have` runs the pure-code path on any text you supply; it works with no model
 call at all.
@@ -110,7 +110,7 @@ loss-detection, and every miss was verified to be a non-loss by hand.
 **Corpus disclosure:** 8 of 9 evaluation notices were written by us in a
 realistic Indian school register; 1 is a real published fee circular (The
 Indian School, Second Shift, dated 2016). The corpus, facts manifest, both
-arms' outputs, and the seed-eval log are in `eval/` and `../killtest/notices/`.
+arms' outputs, and the seed-eval log are in `eval/`.
 
 ## Prior art (and what's different)
 
