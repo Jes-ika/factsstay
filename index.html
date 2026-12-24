@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FactsStay — simplify school notices, lose nothing</title>
+  <style>
+    :root { --ink:#1a2433; --paper:#f6f7f9; --line:#d9dee5; --good:#0d7a3f; --warn:#b26a00; --bad:#b3261e; }
+    * { box-sizing: border-box; }
+    body { margin:0; font-family: Georgia, 'Times New Roman', serif; background:var(--paper); color:var(--ink); }
+    .wrap { max-width: 1060px; margin: 0 auto; padding: 28px 20px 60px; }
+    h1 { margin:0; font-size: 2rem; letter-spacing: .5px; }
+    .tag { margin: 4px 0 24px; color:#5a6572; }
+    label, .pane-head { font-family: system-ui, sans-serif; font-size: .85rem; color:#5a6572; }
+    .pane-head { display:flex; justify-content:space-between; align-items:center; margin-bottom:6px; }
+    textarea { width:100%; padding:12px; font-family:inherit; font-size:1rem; border:1px solid var(--line); border-radius:8px; background:#fff; resize:vertical; }
+    .btnrow { display:flex; gap:10px; margin-top:10px; }
+    button { font-family: system-ui, sans-serif; border-radius:8px; border:1px solid var(--line); padding:9px 16px; font-size:.95rem; cursor:pointer; background:#fff; }
+    button.primary { background:var(--ink); color:#fff; border-color:var(--ink); }
+    button.ghost { color:#3d4854; }
+    button:disabled { opacity:.45; cursor:default; }
+    .error { color:var(--bad); font-family: system-ui, sans-serif; }
+    .banner { font-family: system-ui, sans-serif; padding:12px 16px; border-radius:8px; margin:18px 0 4px; font-weight:600; }
+    .banner-good { background:#e2f3e9; color:var(--good); border:1px solid #bfe3cd; }
+    .banner-warn { background:#fdf1dd; color:var(--warn); border:1px solid #f0d9ac; }
+    .banner-bad  { background:#fbe4e2; color:var(--bad); border:1px solid #f0b9b5; }
+    .banner-degraded { background:#eef1f5; color:#4a5560; border:1px solid var(--line); font-family:system-ui,sans-serif; padding:10px 16px; border-radius:8px; margin:8px 0; font-size:.9rem; }
+    .two-col { display:grid; grid-template-columns:1fr 1fr; gap:18px; margin-top:18px; }
+    .two-col h3, .ledger h3 { font-family: system-ui, sans-serif; font-size:.95rem; }
+    .doc { white-space:pre-wrap; background:#fff; border:1px solid var(--line); border-radius:8px; padding:14px; font-size:.86rem; max-height:420px; overflow:auto; margin:6px 0 0; }
+    table { width:100%; border-collapse:collapse; background:#fff; border:1px solid var(--line); border-radius:8px; overflow:hidden; font-size:.88rem; }
+    th, td { text-align:left; padding:7px 10px; border-bottom:1px solid #eef1f4; font-family: system-ui, sans-serif; }
+    th { background:#f0f2f5; font-size:.78rem; text-transform:uppercase; letter-spacing:.4px; }
+    .tier-survived .tiercell { color:var(--good); font-weight:700; }
+    .tier-dropped   .tiercell { color:var(--warn); font-weight:700; }
+    .tier-changed   .tiercell { color:var(--bad); font-weight:700; }
+    .tier-added     .tiercell { color:#5a6572; font-weight:700; }
+    .catcell { text-transform:uppercase; font-size:.72rem; color:#8a93a0; }
+    .hint { font-family:system-ui,sans-serif; font-size:.8rem; color:#5a6572; }
+    footer { margin-top:36px; font-size:.8rem; color:#7a838e; font-family:system-ui,sans-serif; }
+    @media (max-width: 800px) { .two-col { grid-template-columns:1fr; } }
+  </style>
+</head>
+<body>
+  <div id="root"></div>
+  <script type="module" src="/src/main.jsx"></script>
+</body>
+</html>
