@@ -98,6 +98,7 @@ export default function App() {
         <>
           <div className={banner.cls}>{banner.text}</div>
           {result.degraded && <div className="banner-degraded">{result.message}</div>}
+          {result.repaired && <div className="banner-degraded">Auto-repair ran: first pass missed {result.trace?.[0]?.stats?.dropped ?? '?'} fact(s) → after repair: {s?.dropped ?? 0} missing, {s?.changed ?? 0} changed. (Trace kept in the response for transparency.)</div>}
 
           <section className="two-col">
             <div>
