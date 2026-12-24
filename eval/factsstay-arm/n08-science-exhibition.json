@@ -1,0 +1,152 @@
+{
+  "simplified": "**Notice: Science Exhibition — Register Now**\nNavodaya Heights School\n\n- The Inter-House Science Exhibition is on Saturday, 14 February 2026. Time: 9:00 AM to 1:30 PM. Place: Hall B and the open courtyard.\n- Students of Classes VI–XI can join. Teams must have exactly 3 members. All members must be from the same house. Teams can mix classes, but not houses.\n- Fee: Rs. 150 per team. Pay in cash to the house captain. The captain gives the full amount to the science office.\n- Last date to register: Friday, 30 January 2026, 3:30 PM. No late entries. Judges' schedule is made on 31 January 2026.\n- Each team can show only one working model.\n- Models needing mains power must say the voltage at registration. Only 220V points are available, on the perimeter benches of the hall.\n- No fumes, no open flames, no compressed gas.\n- Model must fit on a table 4 feet by 2.5 feet.\n- Only 40 teams can join. First to register, first served. There is a waiting list of 5 teams. Waiting-list teams will be told by 3 February 2026 if a slot opens.\n- Be ready by 9:15 AM. Judging starts at 9:30 AM.\n- Results: 12:45 PM. Prizes: 1:00 PM. Each winning team member gets a certificate and a Rs. 100 book voucher.\n\nCircular No: NHS/SCI/2026/05 — Date: 16 January 2026",
+  "ledger": [
+    {
+      "tier": "survived",
+      "cat": "count",
+      "original": "Classes VI–XI",
+      "simplified": "Classes VI–XI"
+    },
+    {
+      "tier": "survived",
+      "cat": "count",
+      "original": "3 members",
+      "simplified": "3 members"
+    },
+    {
+      "tier": "survived",
+      "cat": "count",
+      "original": "4 feet by 2.5 feet",
+      "simplified": "4 feet by 2.5 feet"
+    },
+    {
+      "tier": "survived",
+      "cat": "count",
+      "original": "40 teams",
+      "simplified": "40 teams"
+    },
+    {
+      "tier": "survived",
+      "cat": "count",
+      "original": "5 teams",
+      "simplified": "5 teams"
+    },
+    {
+      "tier": "survived",
+      "cat": "count",
+      "original": "100 book",
+      "simplified": "100 book"
+    },
+    {
+      "tier": "survived",
+      "cat": "date",
+      "original": "16 January 2026",
+      "simplified": "16 January 2026"
+    },
+    {
+      "tier": "survived",
+      "cat": "date",
+      "original": "Saturday, 14 February 2026",
+      "simplified": "Saturday, 14 February 2026"
+    },
+    {
+      "tier": "survived",
+      "cat": "date",
+      "original": "Friday, 30 January 2026",
+      "simplified": "Friday, 30 January 2026"
+    },
+    {
+      "tier": "survived",
+      "cat": "date",
+      "original": "31 January 2026",
+      "simplified": "31 January 2026"
+    },
+    {
+      "tier": "survived",
+      "cat": "date",
+      "original": "3 February 2026",
+      "simplified": "3 February 2026"
+    },
+    {
+      "tier": "survived",
+      "cat": "money",
+      "original": "Rs. 150 per team",
+      "simplified": "Rs. 150 per team"
+    },
+    {
+      "tier": "survived",
+      "cat": "money",
+      "original": "Rs. 100",
+      "simplified": "Rs. 100"
+    },
+    {
+      "tier": "survived",
+      "cat": "time",
+      "original": "9:00 AM to 1:30 PM",
+      "simplified": "9:00 AM to 1:30 PM"
+    },
+    {
+      "tier": "survived",
+      "cat": "time",
+      "original": "3:30 PM",
+      "simplified": "3:30 PM"
+    },
+    {
+      "tier": "survived",
+      "cat": "time",
+      "original": "9:30 AM",
+      "simplified": "9:30 AM"
+    },
+    {
+      "tier": "survived",
+      "cat": "time",
+      "original": "9:15 AM",
+      "simplified": "9:15 AM"
+    },
+    {
+      "tier": "survived",
+      "cat": "time",
+      "original": "12:45 PM",
+      "simplified": "12:45 PM"
+    },
+    {
+      "tier": "survived",
+      "cat": "time",
+      "original": "1:00 PM",
+      "simplified": "1:00 PM"
+    }
+  ],
+  "stats": {
+    "total": 19,
+    "survived": 19,
+    "dropped": 0,
+    "changed": 0,
+    "added": 0
+  },
+  "trace": [
+    {
+      "stage": "first-pass",
+      "stats": {
+        "total": 19,
+        "survived": 19,
+        "dropped": 0,
+        "changed": 0,
+        "added": 0
+      }
+    }
+  ],
+  "readability": {
+    "before": {
+      "grade": 7.7,
+      "words": 234,
+      "sentences": 18
+    },
+    "after": {
+      "grade": 3.6,
+      "words": 197,
+      "sentences": 30
+    }
+  },
+  "degraded": false,
+  "repaired": false
+}

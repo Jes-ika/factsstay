@@ -1,0 +1,313 @@
+{
+  "results": [
+    {
+      "notice": "n01-real-trim",
+      "kind": "alter",
+      "cat": "date",
+      "fact": "27-02-2016",
+      "detected": true
+    },
+    {
+      "notice": "n01-real-trim",
+      "kind": "drop",
+      "cat": "date",
+      "fact": "July 2016",
+      "detected": true
+    },
+    {
+      "notice": "n01-real-trim",
+      "kind": "alter",
+      "cat": "date",
+      "fact": "March 2016",
+      "detected": true
+    },
+    {
+      "notice": "n01-real-trim",
+      "kind": "drop",
+      "cat": "count",
+      "fact": "Classes I",
+      "detected": true
+    },
+    {
+      "notice": "n01b-term-fee",
+      "kind": "alter",
+      "cat": "date",
+      "fact": "2 January 2026",
+      "detected": true
+    },
+    {
+      "notice": "n01b-term-fee",
+      "kind": "drop",
+      "cat": "date",
+      "fact": "June 2026",
+      "detected": true
+    },
+    {
+      "notice": "n01b-term-fee",
+      "kind": "alter",
+      "cat": "date",
+      "fact": "Saturday, 10 January 2026",
+      "detected": true
+    },
+    {
+      "notice": "n01b-term-fee",
+      "kind": "drop",
+      "cat": "count",
+      "fact": "Classes I–V",
+      "detected": true
+    },
+    {
+      "notice": "n02b-ptm",
+      "kind": "alter",
+      "cat": "date",
+      "fact": "8 January 2026",
+      "detected": true
+    },
+    {
+      "notice": "n02b-ptm",
+      "kind": "drop",
+      "cat": "count",
+      "fact": "Classes VI",
+      "detected": true
+    },
+    {
+      "notice": "n02b-ptm",
+      "kind": "alter",
+      "cat": "date",
+      "fact": "Saturday, 17 January 2026",
+      "detected": true
+    },
+    {
+      "notice": "n02b-ptm",
+      "kind": "drop",
+      "cat": "time",
+      "fact": "9:00 AM to 12:30 PM",
+      "detected": true
+    },
+    {
+      "notice": "n03-annual-day",
+      "kind": "alter",
+      "cat": "date",
+      "fact": "12 January 2026",
+      "detected": true
+    },
+    {
+      "notice": "n03-annual-day",
+      "kind": "drop",
+      "cat": "date",
+      "fact": "Saturday, 24 January 2026",
+      "detected": true
+    },
+    {
+      "notice": "n03-annual-day",
+      "kind": "alter",
+      "cat": "time",
+      "fact": "5:00 PM",
+      "detected": true
+    },
+    {
+      "notice": "n03-annual-day",
+      "kind": "drop",
+      "cat": "time",
+      "fact": "4:45 PM",
+      "detected": true
+    },
+    {
+      "notice": "n04-exam-schedule",
+      "kind": "alter",
+      "cat": "date",
+      "fact": "5 February 2026",
+      "detected": true
+    },
+    {
+      "notice": "n04-exam-schedule",
+      "kind": "drop",
+      "cat": "count",
+      "fact": "Classes VI",
+      "detected": true
+    },
+    {
+      "notice": "n04-exam-schedule",
+      "kind": "alter",
+      "cat": "date",
+      "fact": "Thursday 26 February 2026",
+      "detected": true
+    },
+    {
+      "notice": "n04-exam-schedule",
+      "kind": "drop",
+      "cat": "date",
+      "fact": "Thursday 5 March 2026",
+      "detected": false
+    },
+    {
+      "notice": "n05-transport-revision",
+      "kind": "alter",
+      "cat": "date",
+      "fact": "20 January 2026",
+      "detected": true
+    },
+    {
+      "notice": "n05-transport-revision",
+      "kind": "drop",
+      "cat": "date",
+      "fact": "Sunday, 1 February 2026",
+      "detected": false
+    },
+    {
+      "notice": "n05-transport-revision",
+      "kind": "alter",
+      "cat": "count",
+      "fact": "Route 7",
+      "detected": true
+    },
+    {
+      "notice": "n05-transport-revision",
+      "kind": "drop",
+      "cat": "time",
+      "fact": "6:55 AM",
+      "detected": false
+    },
+    {
+      "notice": "n06-library-week",
+      "kind": "alter",
+      "cat": "date",
+      "fact": "10 February 2026",
+      "detected": true
+    },
+    {
+      "notice": "n06-library-week",
+      "kind": "drop",
+      "cat": "count",
+      "fact": "2026\n\nBook",
+      "detected": true
+    },
+    {
+      "notice": "n06-library-week",
+      "kind": "alter",
+      "cat": "date",
+      "fact": "Monday, 23 February 2026",
+      "detected": true
+    },
+    {
+      "notice": "n06-library-week",
+      "kind": "drop",
+      "cat": "date",
+      "fact": "Friday, 27 February 2026",
+      "detected": false
+    },
+    {
+      "notice": "n07-winter-uniform",
+      "kind": "alter",
+      "cat": "date",
+      "fact": "27 December 2025",
+      "detected": true
+    },
+    {
+      "notice": "n07-winter-uniform",
+      "kind": "drop",
+      "cat": "date",
+      "fact": "Monday, 5 January 2026",
+      "detected": false
+    },
+    {
+      "notice": "n07-winter-uniform",
+      "kind": "alter",
+      "cat": "money",
+      "fact": "Rs. 1,450",
+      "detected": true
+    },
+    {
+      "notice": "n07-winter-uniform",
+      "kind": "drop",
+      "cat": "count",
+      "fact": "sizes 26–32",
+      "detected": true
+    },
+    {
+      "notice": "n08-science-exhibition",
+      "kind": "alter",
+      "cat": "date",
+      "fact": "Saturday, 14 February 2026",
+      "detected": true
+    },
+    {
+      "notice": "n08-science-exhibition",
+      "kind": "drop",
+      "cat": "time",
+      "fact": "9:00 AM to 1:30 PM",
+      "detected": true
+    },
+    {
+      "notice": "n08-science-exhibition",
+      "kind": "alter",
+      "cat": "count",
+      "fact": "3 members",
+      "detected": true
+    },
+    {
+      "notice": "n08-science-exhibition",
+      "kind": "drop",
+      "cat": "date",
+      "fact": "Friday, 30 January 2026",
+      "detected": true
+    }
+  ],
+  "faByNotice": [
+    {
+      "name": "n01-real-trim",
+      "dropped": 0,
+      "changed": 0
+    },
+    {
+      "name": "n01b-term-fee",
+      "dropped": 0,
+      "changed": 0
+    },
+    {
+      "name": "n02b-ptm",
+      "dropped": 0,
+      "changed": 0
+    },
+    {
+      "name": "n03-annual-day",
+      "dropped": 0,
+      "changed": 0
+    },
+    {
+      "name": "n04-exam-schedule",
+      "dropped": 0,
+      "changed": 0
+    },
+    {
+      "name": "n05-transport-revision",
+      "dropped": 0,
+      "changed": 0
+    },
+    {
+      "name": "n06-library-week",
+      "dropped": 0,
+      "changed": 0
+    },
+    {
+      "name": "n07-winter-uniform",
+      "dropped": 0,
+      "changed": 0
+    },
+    {
+      "name": "n08-science-exhibition",
+      "dropped": 0,
+      "changed": 0
+    }
+  ],
+  "byKind": {
+    "alter": {
+      "n": 18,
+      "caught": 18
+    },
+    "drop": {
+      "n": 18,
+      "caught": 13
+    }
+  }
+}

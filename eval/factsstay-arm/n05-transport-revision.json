@@ -1,0 +1,158 @@
+{
+  "simplified": "SUNSHADE PUBLIC SCHOOL — NEW TRANSPORT ROUTES AND FEES\n\nCircular No: SPS/TR/2026/03\nDate: 20 January 2026\n\nDear Parents,\n\nFrom Sunday, 1 February 2026, the school is changing three bus routes. The changes make travel time shorter.\n\nRoute 7 (Rohini West): New pickup time is 6:55 AM. It was 7:10 AM. Two new stops: Buddha Garden and Sector 9 Community Centre. The Old Market Road stop is removed.\n\nRoute 12 (Pitampura): New pickup time is 7:15 AM. It was 7:25 AM. No stop changes.\n\nRoute 15 (Model Town): This route joins with Route 15-A. Affected students will be told their new pickup point and time by 28 January 2026.\n\nBus fees change from Rs. 2,200 to Rs. 2,500 per quarter. All routes. Starts 1 February 2026. The new fee will first show in the Quarter 2 invoice (April–June 2026). Parents who paid for the full session already will not pay more until next session.\n\nStudents on Routes 7 and 12: In the first week, be at your stop 10 minutes before the new pickup time. Drivers need time to adjust.\n\nTransport helpline: extension 214. Open 6:30 AM to 5:30 PM on working days. After 5:30 PM, leave a message. We will call back the next morning.\n\nFor complaints about routes: Meet Mr. R. Deshpande, Transport In-charge, at the school office. Time: 8:00 AM to 4:00 PM.",
+  "ledger": [
+    {
+      "tier": "survived",
+      "cat": "count",
+      "original": "Route 7",
+      "simplified": "Route 7"
+    },
+    {
+      "tier": "survived",
+      "cat": "count",
+      "original": "Route 12",
+      "simplified": "Route 12"
+    },
+    {
+      "tier": "survived",
+      "cat": "count",
+      "original": "Route 15",
+      "simplified": "Route 15"
+    },
+    {
+      "tier": "survived",
+      "cat": "count",
+      "original": "Route 15-A",
+      "simplified": "Route 15-A"
+    },
+    {
+      "tier": "survived",
+      "cat": "count",
+      "original": "extension 214",
+      "simplified": "extension 214"
+    },
+    {
+      "tier": "survived",
+      "cat": "date",
+      "original": "20 January 2026",
+      "simplified": "20 January 2026"
+    },
+    {
+      "tier": "survived",
+      "cat": "date",
+      "original": "Sunday, 1 February 2026",
+      "simplified": "Sunday, 1 February 2026"
+    },
+    {
+      "tier": "survived",
+      "cat": "date",
+      "original": "28 January 2026",
+      "simplified": "28 January 2026"
+    },
+    {
+      "tier": "survived",
+      "cat": "date",
+      "original": "1 February 2026",
+      "simplified": "1 February 2026"
+    },
+    {
+      "tier": "survived",
+      "cat": "date",
+      "original": "Quarter 2",
+      "simplified": "Quarter 2"
+    },
+    {
+      "tier": "survived",
+      "cat": "date",
+      "original": "April–June 2026",
+      "simplified": "April–June 2026"
+    },
+    {
+      "tier": "survived",
+      "cat": "duration",
+      "original": "10 minutes",
+      "simplified": "10 minutes"
+    },
+    {
+      "tier": "survived",
+      "cat": "money",
+      "original": "Rs. 2,200",
+      "simplified": "Rs. 2,200"
+    },
+    {
+      "tier": "survived",
+      "cat": "money",
+      "original": "Rs. 2,500 per quarter",
+      "simplified": "Rs. 2,500 per quarter"
+    },
+    {
+      "tier": "survived",
+      "cat": "time",
+      "original": "7:10 AM to 6:55 AM",
+      "simplified": "7:10 AM to 6:55 AM"
+    },
+    {
+      "tier": "survived",
+      "cat": "time",
+      "original": "7:25 AM to 7:15 AM",
+      "simplified": "7:25 AM to 7:15 AM"
+    },
+    {
+      "tier": "survived",
+      "cat": "time",
+      "original": "6:30 AM to 5:30 PM",
+      "simplified": "6:30 AM to 5:30 PM"
+    },
+    {
+      "tier": "survived",
+      "cat": "time",
+      "original": "5:30 PM",
+      "simplified": "5:30 PM"
+    },
+    {
+      "tier": "survived",
+      "cat": "time",
+      "original": "8:00 AM",
+      "simplified": "8:00 AM"
+    },
+    {
+      "tier": "survived",
+      "cat": "time",
+      "original": "4:00 PM",
+      "simplified": "4:00 PM"
+    }
+  ],
+  "stats": {
+    "total": 20,
+    "survived": 20,
+    "dropped": 0,
+    "changed": 0,
+    "added": 0
+  },
+  "trace": [
+    {
+      "stage": "first-pass",
+      "stats": {
+        "total": 20,
+        "survived": 20,
+        "dropped": 0,
+        "changed": 0,
+        "added": 0
+      }
+    }
+  ],
+  "readability": {
+    "before": {
+      "grade": 6.5,
+      "words": 211,
+      "sentences": 16
+    },
+    "after": {
+      "grade": 3,
+      "words": 198,
+      "sentences": 28
+    }
+  },
+  "degraded": false,
+  "repaired": false
+}

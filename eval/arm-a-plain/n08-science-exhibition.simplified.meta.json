@@ -1,0 +1,26 @@
+{
+  "notice": "n08-science-exhibition.txt",
+  "chars": 1514,
+  "ms": 10853,
+  "finish_reason": "stop",
+  "usage": {
+    "completion_tokens": 679,
+    "completion_tokens_details": {
+      "reasoning_tokens": 480
+    },
+    "prompt_tokens": 398,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "total_tokens": 1077
+  },
+  "settings": {
+    "model": "glm-5.3-flash",
+    "max_tokens": 32768,
+    "temperature": 1,
+    "top_p": 0.95,
+    "reasoning_effort": "default",
+    "shots": 1
+  },
+  "prompt": "Simplify this school notice for a parent who reads simple English. Keep it short. Reply with only the simplified notice."
+}

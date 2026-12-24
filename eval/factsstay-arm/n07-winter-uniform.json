@@ -1,0 +1,122 @@
+{
+  "simplified": "LITTLE FLOWER CONVENT SCHOOL — WINTER UNIFORM NOTICE\n\nCircular No: LFCS/UN/2026/02    Date: 27 December 2025\n\nFrom Monday, 5 January 2026, all students must wear the full winter uniform.\n\nThe uniform is:\n- Navy blazer with school crest\n- Grey trousers or skirt\n- Grey socks\n- Black leather shoes\n\nSports shoes only during the games period. Woollen caps and gloves must be navy blue with no design.\n\nBuy at the school co-operative store:\n- Blazer: Rs. 1,450 (sizes 26–32), Rs. 1,650 (sizes 34–40)\n- Grey woollen trousers: Rs. 620\n- Skirt: Rs. 580\n\nStore hours: Tuesdays and Thursdays, 8:00 AM to 11:00 AM. Pay by exact cash or UPI only. Buy early. Sizes 30–36 usually run out by mid-January.\n\nRules from 5 January 2026:\n- Incomplete uniform: student is marked present but gets a flag in the diary.\n- Three flags in a term: class teacher calls the parents.\n- Medical need for warmer clothes: give a medical certificate to the class teacher. Exemption is temporary and renewed every 30 days.\n\nExchange unworn items with tags at the store until 31 January 2026. No exchanges after that.",
+  "ledger": [
+    {
+      "tier": "survived",
+      "cat": "count",
+      "original": "sizes 26–32",
+      "simplified": "sizes 26–32"
+    },
+    {
+      "tier": "survived",
+      "cat": "count",
+      "original": "sizes 34–40",
+      "simplified": "sizes 34–40"
+    },
+    {
+      "tier": "survived",
+      "cat": "count",
+      "original": "sizes 30–36",
+      "simplified": "Sizes 30–36"
+    },
+    {
+      "tier": "survived",
+      "cat": "date",
+      "original": "27 December 2025",
+      "simplified": "27 December 2025"
+    },
+    {
+      "tier": "survived",
+      "cat": "date",
+      "original": "Monday, 5 January 2026",
+      "simplified": "Monday, 5 January 2026"
+    },
+    {
+      "tier": "survived",
+      "cat": "date",
+      "original": "mid-January",
+      "simplified": "mid-January"
+    },
+    {
+      "tier": "survived",
+      "cat": "date",
+      "original": "5 January 2026",
+      "simplified": "5 January 2026"
+    },
+    {
+      "tier": "survived",
+      "cat": "date",
+      "original": "31 January 2026",
+      "simplified": "31 January 2026"
+    },
+    {
+      "tier": "survived",
+      "cat": "duration",
+      "original": "30 days",
+      "simplified": "30 days"
+    },
+    {
+      "tier": "survived",
+      "cat": "money",
+      "original": "Rs. 1,450",
+      "simplified": "Rs. 1,450"
+    },
+    {
+      "tier": "survived",
+      "cat": "money",
+      "original": "Rs. 1,650",
+      "simplified": "Rs. 1,650"
+    },
+    {
+      "tier": "survived",
+      "cat": "money",
+      "original": "Rs. 620",
+      "simplified": "Rs. 620"
+    },
+    {
+      "tier": "survived",
+      "cat": "money",
+      "original": "Rs. 580",
+      "simplified": "Rs. 580"
+    },
+    {
+      "tier": "survived",
+      "cat": "time",
+      "original": "8:00 AM to 11:00 AM",
+      "simplified": "8:00 AM to 11:00 AM"
+    }
+  ],
+  "stats": {
+    "total": 14,
+    "survived": 14,
+    "dropped": 0,
+    "changed": 0,
+    "added": 0
+  },
+  "trace": [
+    {
+      "stage": "first-pass",
+      "stats": {
+        "total": 14,
+        "survived": 14,
+        "dropped": 0,
+        "changed": 0,
+        "added": 0
+      }
+    }
+  ],
+  "readability": {
+    "before": {
+      "grade": 7.3,
+      "words": 200,
+      "sentences": 16
+    },
+    "after": {
+      "grade": 5.9,
+      "words": 161,
+      "sentences": 17
+    }
+  },
+  "degraded": false,
+  "repaired": false
+}

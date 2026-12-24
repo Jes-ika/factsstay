@@ -1,0 +1,182 @@
+{
+  "simplified": "BAL BHARTI PUBLIC SCHOOL — TERM 2 FEE NOTICE\n\nCircular No: BBPS/FEE/T2/2026-14        Date: 2 January 2026\n\nDear Parents,\n\nPlease pay the Term 2 fee (January–June 2026) by Saturday, 10 January 2026. This fee covers tuition, activity, and exam charges.\n\nFee amounts:\n- Classes I–V: Rs. 14,500\n- Classes VI–VIII: Rs. 16,200\n- Classes IX–X: Rs. 18,400\n- Classes XI–XII: Rs. 21,300 (Science), Rs. 19,800 (Commerce and Humanities)\n\nLate fee: Rs. 50 per day from 15 January 2026. Pay between 11 January and 14 January with no late fee. Pay at the school fee counter (working days, 8:30 AM to 12:00 noon) or on the parent portal. After 14 January, pay online only. The counter will not take Term 2 payments.\n\nCheque rules:\n- Write the student's admission number and class on the back of the cheque.\n- Cheques are accepted only until 9 January 2026.\n- Two cheque bounces in a session means online payment only for the rest of the session.\n\nTransport fee for Quarter 4 (January–March) was already paid with Term 1 in November 2025. Do not pay it now. If your invoice shows a transport charge, report it to the accounts office by 12 January 2026. Fixes take 7 working days.\n\nPortal payments give a receipt right away. At the counter, take your stamped receipt before you leave. A duplicate receipt takes 3 working days.",
+  "ledger": [
+    {
+      "tier": "survived",
+      "cat": "count",
+      "original": "Classes I–V",
+      "simplified": "Classes I–V"
+    },
+    {
+      "tier": "survived",
+      "cat": "count",
+      "original": "Classes VI–VIII",
+      "simplified": "Classes VI–VIII"
+    },
+    {
+      "tier": "survived",
+      "cat": "count",
+      "original": "Classes IX–X",
+      "simplified": "Classes IX–X"
+    },
+    {
+      "tier": "survived",
+      "cat": "count",
+      "original": "Classes XI–XII",
+      "simplified": "Classes XI–XII"
+    },
+    {
+      "tier": "survived",
+      "cat": "date",
+      "original": "2 January 2026",
+      "simplified": "2 January 2026"
+    },
+    {
+      "tier": "survived",
+      "cat": "date",
+      "original": "June 2026",
+      "simplified": "June 2026"
+    },
+    {
+      "tier": "survived",
+      "cat": "date",
+      "original": "Saturday, 10 January 2026",
+      "simplified": "Saturday, 10 January 2026"
+    },
+    {
+      "tier": "survived",
+      "cat": "date",
+      "original": "15 January 2026",
+      "simplified": "15 January 2026"
+    },
+    {
+      "tier": "survived",
+      "cat": "date",
+      "original": "11 January",
+      "simplified": "11 January"
+    },
+    {
+      "tier": "survived",
+      "cat": "date",
+      "original": "14 January",
+      "simplified": "14 January"
+    },
+    {
+      "tier": "survived",
+      "cat": "date",
+      "original": "9 January 2026",
+      "simplified": "9 January 2026"
+    },
+    {
+      "tier": "survived",
+      "cat": "date",
+      "original": "Quarter 4",
+      "simplified": "Quarter 4"
+    },
+    {
+      "tier": "survived",
+      "cat": "date",
+      "original": "November 2025",
+      "simplified": "November 2025"
+    },
+    {
+      "tier": "survived",
+      "cat": "date",
+      "original": "12 January 2026",
+      "simplified": "12 January 2026"
+    },
+    {
+      "tier": "survived",
+      "cat": "duration",
+      "original": "7 working days",
+      "simplified": "7 working days"
+    },
+    {
+      "tier": "survived",
+      "cat": "duration",
+      "original": "3 working days",
+      "simplified": "3 working days"
+    },
+    {
+      "tier": "survived",
+      "cat": "money",
+      "original": "Rs. 14,500",
+      "simplified": "Rs. 14,500"
+    },
+    {
+      "tier": "survived",
+      "cat": "money",
+      "original": "Rs. 16,200",
+      "simplified": "Rs. 16,200"
+    },
+    {
+      "tier": "survived",
+      "cat": "money",
+      "original": "Rs. 18,400",
+      "simplified": "Rs. 18,400"
+    },
+    {
+      "tier": "survived",
+      "cat": "money",
+      "original": "Rs. 21,300",
+      "simplified": "Rs. 21,300"
+    },
+    {
+      "tier": "survived",
+      "cat": "money",
+      "original": "Rs. 19,800",
+      "simplified": "Rs. 19,800"
+    },
+    {
+      "tier": "survived",
+      "cat": "money",
+      "original": "Rs. 50 per day",
+      "simplified": "Rs. 50 per day"
+    },
+    {
+      "tier": "survived",
+      "cat": "time",
+      "original": "8:30 AM to 12:00",
+      "simplified": "8:30 AM to 12:00"
+    },
+    {
+      "tier": "survived",
+      "cat": "time",
+      "original": "noon",
+      "simplified": "noon"
+    }
+  ],
+  "stats": {
+    "total": 24,
+    "survived": 24,
+    "dropped": 0,
+    "changed": 0,
+    "added": 0
+  },
+  "trace": [
+    {
+      "stage": "first-pass",
+      "stats": {
+        "total": 24,
+        "survived": 24,
+        "dropped": 0,
+        "changed": 0,
+        "added": 0
+      }
+    }
+  ],
+  "readability": {
+    "before": {
+      "grade": 7.8,
+      "words": 232,
+      "sentences": 17
+    },
+    "after": {
+      "grade": 5,
+      "words": 199,
+      "sentences": 23
+    }
+  },
+  "degraded": false,
+  "repaired": false
+}

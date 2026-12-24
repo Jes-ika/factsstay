@@ -1,0 +1,26 @@
+{
+  "notice": "n01b-term-fee.txt",
+  "chars": 1544,
+  "ms": 15996,
+  "finish_reason": "stop",
+  "usage": {
+    "completion_tokens": 1007,
+    "completion_tokens_details": {
+      "reasoning_tokens": 712
+    },
+    "prompt_tokens": 431,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "total_tokens": 1438
+  },
+  "settings": {
+    "model": "glm-5.3-flash",
+    "max_tokens": 32768,
+    "temperature": 1,
+    "top_p": 0.95,
+    "reasoning_effort": "default",
+    "shots": 1
+  },
+  "prompt": "Simplify this school notice for a parent who reads simple English. Keep it short. Reply with only the simplified notice."
+}

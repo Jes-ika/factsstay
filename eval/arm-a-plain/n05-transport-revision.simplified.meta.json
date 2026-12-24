@@ -1,0 +1,26 @@
+{
+  "notice": "n05-transport-revision.txt",
+  "chars": 1408,
+  "ms": 12778,
+  "finish_reason": "stop",
+  "usage": {
+    "completion_tokens": 969,
+    "completion_tokens_details": {
+      "reasoning_tokens": 654
+    },
+    "prompt_tokens": 404,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "total_tokens": 1373
+  },
+  "settings": {
+    "model": "glm-5.3-flash",
+    "max_tokens": 32768,
+    "temperature": 1,
+    "top_p": 0.95,
+    "reasoning_effort": "default",
+    "shots": 1
+  },
+  "prompt": "Simplify this school notice for a parent who reads simple English. Keep it short. Reply with only the simplified notice."
+}

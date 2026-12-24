@@ -1,0 +1,158 @@
+{
+  "simplified": "**SARASWATI VIDYA MANDIR — PARENT-TEACHER MEETING (CLASSES VI–VIII)**\n\nCircular No: SVM/PTM/2026/01 — 8 January 2026\n\nThe second Parent-Teacher Meeting for Classes VI, VII and VIII is on Saturday, 17 January 2026, from 9:00 AM to 12:30 PM, in your child's classroom.\n\n- Each parent gets 8 minutes. Slot slips with your child's roll number and time were given out on 14 January 2026.\n- No slip? Get a duplicate from the class teacher before 10:00 AM on meeting day.\n- More than 20 minutes late? You will be seen between 12:00 noon and 12:30 PM.\n\n- Maths, Science and English teachers are in the classroom.\n- Other subject teachers are at corridor tables.\n- Counsellor Ms. Kavita Rao is in Room 14, 9:30 AM to 11:30 AM. Sign up at reception for a 15-minute private slot.\n\n**Report cards** for the December assessment are given at the meeting with parent's signature. They will not be sent home with students. If you cannot come on 17 January 2026, collect it from the class teacher on any working day until 31 January 2026, between 1:00 PM and 3:00 PM. Bring your parent ID card.\n\n**Rules:**\n- Students leave from the main gate only. The Cycle Gate is closed on meeting days.\n- Park vehicles outside. No vehicles inside the campus on meeting days.",
+  "ledger": [
+    {
+      "tier": "survived",
+      "cat": "count",
+      "original": "CLASSES VI–VIII",
+      "simplified": "CLASSES VI–VIII"
+    },
+    {
+      "tier": "survived",
+      "cat": "count",
+      "original": "Classes VI",
+      "simplified": "Classes VI"
+    },
+    {
+      "tier": "survived",
+      "cat": "count",
+      "original": "Room 14",
+      "simplified": "Room 14"
+    },
+    {
+      "tier": "survived",
+      "cat": "date",
+      "original": "8 January 2026",
+      "simplified": "8 January 2026"
+    },
+    {
+      "tier": "survived",
+      "cat": "date",
+      "original": "Saturday, 17 January 2026",
+      "simplified": "Saturday, 17 January 2026"
+    },
+    {
+      "tier": "survived",
+      "cat": "date",
+      "original": "14 January 2026",
+      "simplified": "14 January 2026"
+    },
+    {
+      "tier": "survived",
+      "cat": "date",
+      "original": "17 January 2026",
+      "simplified": "17 January 2026"
+    },
+    {
+      "tier": "survived",
+      "cat": "date",
+      "original": "31 January 2026",
+      "simplified": "31 January 2026"
+    },
+    {
+      "tier": "survived",
+      "cat": "duration",
+      "original": "8 minutes",
+      "simplified": "8 minutes"
+    },
+    {
+      "tier": "survived",
+      "cat": "duration",
+      "original": "20 minutes",
+      "simplified": "20 minutes"
+    },
+    {
+      "tier": "survived",
+      "cat": "duration",
+      "original": "15-minute",
+      "simplified": "15-minute"
+    },
+    {
+      "tier": "survived",
+      "cat": "name",
+      "original": "Ms. Kavita Rao",
+      "simplified": "Ms. Kavita Rao"
+    },
+    {
+      "tier": "survived",
+      "cat": "time",
+      "original": "9:00 AM to 12:30 PM",
+      "simplified": "9:00 AM to 12:30 PM"
+    },
+    {
+      "tier": "survived",
+      "cat": "time",
+      "original": "10:00 AM",
+      "simplified": "10:00 AM"
+    },
+    {
+      "tier": "survived",
+      "cat": "time",
+      "original": "12:00",
+      "simplified": "12:00"
+    },
+    {
+      "tier": "survived",
+      "cat": "time",
+      "original": "noon",
+      "simplified": "noon"
+    },
+    {
+      "tier": "survived",
+      "cat": "time",
+      "original": "12:30 PM",
+      "simplified": "12:30 PM"
+    },
+    {
+      "tier": "survived",
+      "cat": "time",
+      "original": "9:30 AM to 11:30 AM",
+      "simplified": "9:30 AM to 11:30 AM"
+    },
+    {
+      "tier": "survived",
+      "cat": "time",
+      "original": "1:00 PM",
+      "simplified": "1:00 PM"
+    },
+    {
+      "tier": "survived",
+      "cat": "time",
+      "original": "3:00 PM",
+      "simplified": "3:00 PM"
+    }
+  ],
+  "stats": {
+    "total": 20,
+    "survived": 20,
+    "dropped": 0,
+    "changed": 0,
+    "added": 0
+  },
+  "trace": [
+    {
+      "stage": "first-pass",
+      "stats": {
+        "total": 20,
+        "survived": 20,
+        "dropped": 0,
+        "changed": 0,
+        "added": 0
+      }
+    }
+  ],
+  "readability": {
+    "before": {
+      "grade": 10.3,
+      "words": 241,
+      "sentences": 12
+    },
+    "after": {
+      "grade": 5.5,
+      "words": 195,
+      "sentences": 20
+    }
+  },
+  "degraded": false,
+  "repaired": false
+}

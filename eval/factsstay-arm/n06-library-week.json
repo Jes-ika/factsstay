@@ -1,0 +1,182 @@
+{
+  "simplified": "GREENFIELD WORLD SCHOOL — BOOK WEEK AND LIBRARY RETURN NOTICE\n\nCircular No: GWS/LIB/2026/11 — Date: 10 February 2026\n\nBook Week runs from Monday, 23 February 2026 to Friday, 27 February 2026.\n\nDuring Book Week, students may borrow up to 4 books instead of 2. The borrow time is 14 days instead of 7.\n\nReturn all overdue books before your class library period during Book Week. Overdue fine: Rs. 2 per day, up to Rs. 100 per book. Lost books: you pay the book cost plus Rs. 50. Pay fines only at the library counter, 8:30 AM to 2:00 PM, on weekdays.\n\nAuthor Ms. Anita Bhattacharya will speak in the junior library on Wednesday, 25 February 2026. Classes V–VII attend at 11:00 AM. Classes VIII–X attend at 12:00 noon. Library members must attend. Non-members can skip only with a written note from a parent.\n\nThe library is closed on Saturday, 28 February 2026 for stock-taking. It reopens Monday, 2 March 2026 at 8:00 AM.\n\nBookmark competition: one entry per student. Give it to the library counter by Thursday, 26 February 2026, 3:00 PM. Winners will be announced at Friday assembly on 27 February 2026.",
+  "ledger": [
+    {
+      "tier": "survived",
+      "cat": "count",
+      "original": "2026\n\nBook",
+      "simplified": "2026\n\nBook"
+    },
+    {
+      "tier": "survived",
+      "cat": "count",
+      "original": "up to 4 books",
+      "simplified": "up to 4 books"
+    },
+    {
+      "tier": "survived",
+      "cat": "count",
+      "original": "Classes V–VII",
+      "simplified": "Classes V–VII"
+    },
+    {
+      "tier": "survived",
+      "cat": "count",
+      "original": "Classes VIII–X",
+      "simplified": "Classes VIII–X"
+    },
+    {
+      "tier": "survived",
+      "cat": "date",
+      "original": "10 February 2026",
+      "simplified": "10 February 2026"
+    },
+    {
+      "tier": "survived",
+      "cat": "date",
+      "original": "Monday, 23 February 2026",
+      "simplified": "Monday, 23 February 2026"
+    },
+    {
+      "tier": "survived",
+      "cat": "date",
+      "original": "Friday, 27 February 2026",
+      "simplified": "Friday, 27 February 2026"
+    },
+    {
+      "tier": "survived",
+      "cat": "date",
+      "original": "Wednesday, 25 February 2026",
+      "simplified": "Wednesday, 25 February 2026"
+    },
+    {
+      "tier": "survived",
+      "cat": "date",
+      "original": "Saturday, 28 February 2026",
+      "simplified": "Saturday, 28 February 2026"
+    },
+    {
+      "tier": "survived",
+      "cat": "date",
+      "original": "Monday, 2 March 2026",
+      "simplified": "Monday, 2 March 2026"
+    },
+    {
+      "tier": "survived",
+      "cat": "date",
+      "original": "Thursday, 26 February 2026",
+      "simplified": "Thursday, 26 February 2026"
+    },
+    {
+      "tier": "survived",
+      "cat": "date",
+      "original": "27 February 2026",
+      "simplified": "27 February 2026"
+    },
+    {
+      "tier": "survived",
+      "cat": "duration",
+      "original": "14 days",
+      "simplified": "14 days"
+    },
+    {
+      "tier": "survived",
+      "cat": "money",
+      "original": "Rs. 2 per day",
+      "simplified": "Rs. 2 per day"
+    },
+    {
+      "tier": "survived",
+      "cat": "money",
+      "original": "Rs. 100 per book",
+      "simplified": "Rs. 100 per book"
+    },
+    {
+      "tier": "survived",
+      "cat": "money",
+      "original": "Rs. 50",
+      "simplified": "Rs. 50"
+    },
+    {
+      "tier": "survived",
+      "cat": "name",
+      "original": "Ms. Anita Bhattacharya",
+      "simplified": "Ms. Anita Bhattacharya"
+    },
+    {
+      "tier": "survived",
+      "cat": "time",
+      "original": "8:30 AM",
+      "simplified": "8:30 AM"
+    },
+    {
+      "tier": "survived",
+      "cat": "time",
+      "original": "2:00 PM",
+      "simplified": "2:00 PM"
+    },
+    {
+      "tier": "survived",
+      "cat": "time",
+      "original": "11:00 AM",
+      "simplified": "11:00 AM"
+    },
+    {
+      "tier": "survived",
+      "cat": "time",
+      "original": "12:00",
+      "simplified": "12:00"
+    },
+    {
+      "tier": "survived",
+      "cat": "time",
+      "original": "noon",
+      "simplified": "noon"
+    },
+    {
+      "tier": "survived",
+      "cat": "time",
+      "original": "8:00 AM",
+      "simplified": "8:00 AM"
+    },
+    {
+      "tier": "survived",
+      "cat": "time",
+      "original": "3:00 PM",
+      "simplified": "3:00 PM"
+    }
+  ],
+  "stats": {
+    "total": 24,
+    "survived": 24,
+    "dropped": 0,
+    "changed": 0,
+    "added": 0
+  },
+  "trace": [
+    {
+      "stage": "first-pass",
+      "stats": {
+        "total": 24,
+        "survived": 24,
+        "dropped": 0,
+        "changed": 0,
+        "added": 0
+      }
+    }
+  ],
+  "readability": {
+    "before": {
+      "grade": 7.6,
+      "words": 208,
+      "sentences": 15
+    },
+    "after": {
+      "grade": 5.6,
+      "words": 167,
+      "sentences": 21
+    }
+  },
+  "degraded": false,
+  "repaired": false
+}

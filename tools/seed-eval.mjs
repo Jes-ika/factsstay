@@ -63,7 +63,7 @@ const faByNotice = [];
 
 for (const name of NOTICES) {
   const orig = readFileSync(new URL(`../../killtest/notices/${name}.txt`, import.meta.url), 'utf8');
-  const simp = readFileSync(new URL(`./factsstay-arm/${name}.txt`, import.meta.url), 'utf8');
+  const simp = readFileSync(new URL(`../eval/factsstay-arm/${name}.txt`, import.meta.url), 'utf8');
 
   // false alarms on the clean pair
   const clean = buildLedger(orig, simp);
@@ -90,8 +90,8 @@ for (const name of NOTICES) {
 }
 
 const faTotal = faByNotice.reduce((a, r) => a + r.dropped + r.changed, 0);
-mkdirSync(new URL('./eval/', import.meta.url), { recursive: true });
-writeFileSync(new URL('./eval/seed-eval.json', import.meta.url), JSON.stringify({ results, faByNotice, byKind }, null, 2));
+mkdirSync(new URL('../eval/', import.meta.url), { recursive: true });
+writeFileSync(new URL('../eval/seed-eval.json', import.meta.url), JSON.stringify({ results, faByNotice, byKind }, null, 2));
 
 console.log(`SEEDED: ${total} corruptions (${byKind.alter.n} alter / ${byKind.drop.n} drop)`);
 console.log(`DETECTED: ${caught}/${total} = ${Math.round((caught / total) * 100)}%  (alter ${byKind.alter.caught}/${byKind.alter.n}, drop ${byKind.drop.caught}/${byKind.drop.n})`);

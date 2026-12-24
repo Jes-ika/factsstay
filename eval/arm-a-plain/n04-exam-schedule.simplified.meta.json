@@ -1,0 +1,26 @@
+{
+  "notice": "n04-exam-schedule.txt",
+  "chars": 1327,
+  "ms": 12193,
+  "finish_reason": "stop",
+  "usage": {
+    "completion_tokens": 795,
+    "completion_tokens_details": {
+      "reasoning_tokens": 559
+    },
+    "prompt_tokens": 373,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "total_tokens": 1168
+  },
+  "settings": {
+    "model": "glm-5.3-flash",
+    "max_tokens": 32768,
+    "temperature": 1,
+    "top_p": 0.95,
+    "reasoning_effort": "default",
+    "shots": 1
+  },
+  "prompt": "Simplify this school notice for a parent who reads simple English. Keep it short. Reply with only the simplified notice."
+}

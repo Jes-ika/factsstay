@@ -1,0 +1,188 @@
+{
+  "simplified": "St. Mary's High School — Annual Exam Schedule, Classes VI–IX\n\nCircular No: SMHS/EX/2026/07 — Date: 5 February 2026\n\nExams for Classes VI to IX are from Thursday 26 February 2026 to Thursday 5 March 2026. Papers run from 8:00 AM to 10:30 AM. Students must be in their seats by 7:45 AM. The gate closes at 7:50 AM. Late students must wait for the second bell.\n\nExam days:\n- 26 February: English (all classes)\n- 27 February: Hindi or French (as chosen)\n- 28 February: Mathematics\n- 2 March: Science\n- 4 March: Social Studies\n- 5 March: Computer Applications (only Classes VIII and IX)\n\nClass IX students may use a non-programmable calculator for Maths only. Geometry boxes are allowed only for Maths. No other exam allows pouches on the desk.\n\nSubject teachers have shared the syllabus. It goes up to Chapter 12 in the textbooks. Social Studies goes up to Chapter 10.\n\nReport cards: 21 March 2026, 9:00 AM to 11:00 AM. Parents must come with students. Students alone will not get report cards.\n\nAnswer-viewing for Classes X and XII board students: 18 March 2026, 11:00 AM to 1:00 PM. This is a separate event.",
+  "ledger": [
+    {
+      "tier": "survived",
+      "cat": "count",
+      "original": "CLASSES VI–IX",
+      "simplified": "Classes VI–IX"
+    },
+    {
+      "tier": "survived",
+      "cat": "count",
+      "original": "Classes VI",
+      "simplified": "Classes VI"
+    },
+    {
+      "tier": "survived",
+      "cat": "count",
+      "original": "Classes VIII",
+      "simplified": "Classes VIII"
+    },
+    {
+      "tier": "survived",
+      "cat": "count",
+      "original": "Class IX",
+      "simplified": "Class IX"
+    },
+    {
+      "tier": "survived",
+      "cat": "count",
+      "original": "Chapter 12",
+      "simplified": "Chapter 12"
+    },
+    {
+      "tier": "survived",
+      "cat": "count",
+      "original": "Chapter 10",
+      "simplified": "Chapter 10"
+    },
+    {
+      "tier": "survived",
+      "cat": "count",
+      "original": "Classes X",
+      "simplified": "Classes X"
+    },
+    {
+      "tier": "survived",
+      "cat": "date",
+      "original": "5 February 2026",
+      "simplified": "5 February 2026"
+    },
+    {
+      "tier": "survived",
+      "cat": "date",
+      "original": "Thursday, 26 February 2026",
+      "simplified": "Thursday 26 February 2026"
+    },
+    {
+      "tier": "survived",
+      "cat": "date",
+      "original": "Thursday, 5 March 2026",
+      "simplified": "Thursday 5 March 2026"
+    },
+    {
+      "tier": "survived",
+      "cat": "date",
+      "original": "26 February",
+      "simplified": "26 February"
+    },
+    {
+      "tier": "survived",
+      "cat": "date",
+      "original": "27 February",
+      "simplified": "27 February"
+    },
+    {
+      "tier": "survived",
+      "cat": "date",
+      "original": "28 February",
+      "simplified": "28 February"
+    },
+    {
+      "tier": "survived",
+      "cat": "date",
+      "original": "2 March",
+      "simplified": "2 March"
+    },
+    {
+      "tier": "survived",
+      "cat": "date",
+      "original": "4 March",
+      "simplified": "4 March"
+    },
+    {
+      "tier": "survived",
+      "cat": "date",
+      "original": "5 March",
+      "simplified": "5 March"
+    },
+    {
+      "tier": "survived",
+      "cat": "date",
+      "original": "21 March 2026",
+      "simplified": "21 March 2026"
+    },
+    {
+      "tier": "survived",
+      "cat": "date",
+      "original": "18 March 2026",
+      "simplified": "18 March 2026"
+    },
+    {
+      "tier": "survived",
+      "cat": "time",
+      "original": "8:00 AM",
+      "simplified": "8:00 AM"
+    },
+    {
+      "tier": "survived",
+      "cat": "time",
+      "original": "10:30 AM",
+      "simplified": "10:30 AM"
+    },
+    {
+      "tier": "survived",
+      "cat": "time",
+      "original": "7:45 AM",
+      "simplified": "7:45 AM"
+    },
+    {
+      "tier": "survived",
+      "cat": "time",
+      "original": "7:50 AM",
+      "simplified": "7:50 AM"
+    },
+    {
+      "tier": "survived",
+      "cat": "time",
+      "original": "9:00 AM",
+      "simplified": "9:00 AM"
+    },
+    {
+      "tier": "survived",
+      "cat": "time",
+      "original": "11:00 AM",
+      "simplified": "11:00 AM"
+    },
+    {
+      "tier": "survived",
+      "cat": "time",
+      "original": "11:00 AM to 1:00 PM",
+      "simplified": "11:00 AM to 1:00 PM"
+    }
+  ],
+  "stats": {
+    "total": 25,
+    "survived": 25,
+    "dropped": 0,
+    "changed": 0,
+    "added": 0
+  },
+  "trace": [
+    {
+      "stage": "first-pass",
+      "stats": {
+        "total": 25,
+        "survived": 25,
+        "dropped": 0,
+        "changed": 0,
+        "added": 0
+      }
+    }
+  ],
+  "readability": {
+    "before": {
+      "grade": 10.6,
+      "words": 195,
+      "sentences": 10
+    },
+    "after": {
+      "grade": 5.4,
+      "words": 167,
+      "sentences": 17
+    }
+  },
+  "degraded": false,
+  "repaired": false
+}

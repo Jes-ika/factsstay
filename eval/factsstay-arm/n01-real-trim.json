@@ -1,0 +1,126 @@
+{
+  "simplified": "**Notice: The Indian School - Second Shift**\n**Fee Circular — Date: 27-02-2016**\n\nDear Parent,\n\nPay the fee for April to July 2016 by **March 2016**.\n\n| Fee | Pre-Primary | Classes I to V |\n|---|---|---|\n| Annual Charges | Rs.15500/- | Rs.15500/- |\n| Development Fee | Rs.6840/- | Rs.6840/- |\n| Tuition Fee | Rs.3800 x 4 = Rs.15,200/- | Rs.3800 x 4 = Rs.15,200/- |\n| Earmarked levies | - | Rs.290 x 4 = Rs.1160/- |\n| **Total Payable** | **Rs.37540/-** | **Rs.38,700/-** |\n\n**How to pay:**\n\n- Drop a cheque for \"The Indian School-Second Shift\" in the Drop Box at the school main gate.\n- Write on the back of the cheque: child's name, admission number, class, section, and mobile number.\n- A receipt will be issued on demand.\n\n**Online payment — HDFC BANK LTD:**\n- Address: S-355 Panchshil Park, New Delhi-110017\n- MICR Code: 110240029\n- Account Title: The Indian School-Second Shift\n- Account No.: 50100144079782\n- IFSC/NEFT Code: HDFC0000248\n\nFor NEFT transfers, you **must** send an email confirmation to: thefoundationsch@email.com. Write the child's name, fee amount, date of transaction, class, admission number, and your (remitter's) name. This helps us update your child's record.\n\n**School Calendar:**\n- Jan 26, 2027 — Republic Day - Holiday\n- Jan 1, 2027 — Winter Break\n- Dec 25, 2026 — Christmas Day - Holiday\n\nThank you,\nBursar",
+  "ledger": [
+    {
+      "tier": "survived",
+      "cat": "count",
+      "original": "Classes I",
+      "simplified": "Classes I"
+    },
+    {
+      "tier": "survived",
+      "cat": "date",
+      "original": "27-02-2016",
+      "simplified": "27-02-2016"
+    },
+    {
+      "tier": "survived",
+      "cat": "date",
+      "original": "July 2016",
+      "simplified": "July 2016"
+    },
+    {
+      "tier": "survived",
+      "cat": "date",
+      "original": "March 2016",
+      "simplified": "March 2016"
+    },
+    {
+      "tier": "survived",
+      "cat": "date",
+      "original": "Jan 26",
+      "simplified": "Jan 26"
+    },
+    {
+      "tier": "survived",
+      "cat": "date",
+      "original": "Jan 1",
+      "simplified": "Jan 1"
+    },
+    {
+      "tier": "survived",
+      "cat": "date",
+      "original": "Dec 25",
+      "simplified": "Dec 25"
+    },
+    {
+      "tier": "survived",
+      "cat": "money",
+      "original": "Rs.15500/-",
+      "simplified": "Rs.15500/-"
+    },
+    {
+      "tier": "survived",
+      "cat": "money",
+      "original": "Rs.6840/-",
+      "simplified": "Rs.6840/-"
+    },
+    {
+      "tier": "survived",
+      "cat": "money",
+      "original": "Rs.3800x4=Rs.15,200",
+      "simplified": "Rs.3800 x 4 = Rs.15,200/-"
+    },
+    {
+      "tier": "survived",
+      "cat": "money",
+      "original": "Rs. 290x4=Rs. 1160/-",
+      "simplified": "Rs.290 x 4 = Rs.1160/-"
+    },
+    {
+      "tier": "survived",
+      "cat": "money",
+      "original": "Rs.37540/-",
+      "simplified": "Rs.37540/-"
+    },
+    {
+      "tier": "survived",
+      "cat": "money",
+      "original": "Rs. 38,700/-",
+      "simplified": "Rs.38,700/-"
+    }
+  ],
+  "stats": {
+    "total": 13,
+    "survived": 13,
+    "dropped": 0,
+    "changed": 0,
+    "added": 0
+  },
+  "trace": [
+    {
+      "stage": "first-pass",
+      "stats": {
+        "total": 13,
+        "survived": 9,
+        "dropped": 3,
+        "changed": 1,
+        "added": 0
+      }
+    },
+    {
+      "stage": "after-repair",
+      "stats": {
+        "total": 13,
+        "survived": 13,
+        "dropped": 0,
+        "changed": 0,
+        "added": 0
+      }
+    }
+  ],
+  "readability": {
+    "before": {
+      "grade": 7,
+      "words": 234,
+      "sentences": 23
+    },
+    "after": {
+      "grade": 4.6,
+      "words": 178,
+      "sentences": 21
+    }
+  },
+  "degraded": false,
+  "repaired": true
+}

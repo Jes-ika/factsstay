@@ -1,0 +1,235 @@
+############ n01-real-trim ############
+
+## MONEY
+  IN ORIGINAL, NOT IN SIMPLIFIED (candidates: dropped/altered):
+    - "Rs.15500/-"
+    - "Rs.6840/-"
+    - "Rs.3800x4=Rs.15,200"
+    - "Rs. 290x4=Rs. 1160/-"
+    - "Rs.37540/-"
+    - "Rs. 38,700/-"
+  IN SIMPLIFIED, NOT IN ORIGINAL (candidates: added/paraphrase):
+    + "Rs. 37,540"
+    + "Rs. 38,700"
+
+## DATE
+  IN ORIGINAL, NOT IN SIMPLIFIED (candidates: dropped/altered):
+    - "27-02-2016"
+    - "March 2016"
+  IN SIMPLIFIED, NOT IN ORIGINAL (candidates: added/paraphrase):
+    + "31 March 2016"
+
+=== SUMMARY candidates: survived=2 dropped/alter=8 added=3 ===
+(adjudicate against FACTS-MANIFEST.md — paraphrases count as survived)
+############ n01b-term-fee ############
+
+## DATE
+  IN ORIGINAL, NOT IN SIMPLIFIED (candidates: dropped/altered):
+    - "15 January 2026"
+    - "11 January"
+    - "9 January 2026"
+    - "November 2025"
+    - "12 January 2026"
+  IN SIMPLIFIED, NOT IN ORIGINAL (candidates: added/paraphrase):
+    + "10 January"
+    + "15 January"
+    + "9 January"
+    + "12 January"
+
+## TIME
+  IN ORIGINAL, NOT IN SIMPLIFIED (candidates: dropped/altered):
+    - "8:30 AM to 12:00"
+  IN SIMPLIFIED, NOT IN ORIGINAL (candidates: added/paraphrase):
+    + "8:30 AM"
+
+## DURATION
+  IN ORIGINAL, NOT IN SIMPLIFIED (candidates: dropped/altered):
+    - "7 working days"
+
+## COUNT
+  IN ORIGINAL, NOT IN SIMPLIFIED (candidates: dropped/altered):
+    - "Quarter 4"
+
+=== SUMMARY candidates: survived=16 dropped/alter=8 added=5 ===
+(adjudicate against FACTS-MANIFEST.md — paraphrases count as survived)
+############ n02b-ptm ############
+
+## DATE
+  IN ORIGINAL, NOT IN SIMPLIFIED (candidates: dropped/altered):
+    - "8 January 2026"
+    - "14 January 2026"
+    - "17 January 2026"
+    - "31 January 2026"
+  IN SIMPLIFIED, NOT IN ORIGINAL (candidates: added/paraphrase):
+    + "14 January"
+    + "31 January"
+
+## TIME
+  IN ORIGINAL, NOT IN SIMPLIFIED (candidates: dropped/altered):
+    - "9:00 AM to 12:30 PM"
+    - "noon"
+    - "12:30 PM"
+    - "9:30 AM to 11:30 AM"
+    - "1:00 PM"
+    - "3:00 PM"
+  IN SIMPLIFIED, NOT IN ORIGINAL (candidates: added/paraphrase):
+    + "9:00 AM – 12:30 PM"
+    + "12:30"
+    + "9:30–11:30 AM"
+    + "1:00–3:00 PM"
+
+## COUNT
+  IN ORIGINAL, NOT IN SIMPLIFIED (candidates: dropped/altered):
+    - "CLASSES VI–VIII"
+
+=== SUMMARY candidates: survived=9 dropped/alter=11 added=6 ===
+(adjudicate against FACTS-MANIFEST.md — paraphrases count as survived)
+############ n03-annual-day ############
+
+## DATE
+  IN ORIGINAL, NOT IN SIMPLIFIED (candidates: dropped/altered):
+    - "12 January 2026"
+    - "19 January"
+  IN SIMPLIFIED, NOT IN ORIGINAL (candidates: added/paraphrase):
+    + "20 January"
+
+## TIME
+  IN ORIGINAL, NOT IN SIMPLIFIED (candidates: dropped/altered):
+    - "10:00 AM"
+    - "1:00 PM"
+  IN SIMPLIFIED, NOT IN ORIGINAL (candidates: added/paraphrase):
+    + "10:00 AM to 1:00 PM"
+
+=== SUMMARY candidates: survived=12 dropped/alter=4 added=2 ===
+(adjudicate against FACTS-MANIFEST.md — paraphrases count as survived)
+############ n04-exam-schedule ############
+
+## DATE
+  IN ORIGINAL, NOT IN SIMPLIFIED (candidates: dropped/altered):
+    - "5 February 2026"
+    - "Thursday, 26 February"
+    - "Thursday, 5 March"
+    - "27 February"
+    - "28 February"
+    - "2 March"
+    - "4 March"
+    - "5 March"
+    - "21 March 2026"
+    - "18 March 2026"
+  IN SIMPLIFIED, NOT IN ORIGINAL (candidates: added/paraphrase):
+    + "5 March 2026"
+    + "21 March"
+
+## TIME
+  IN ORIGINAL, NOT IN SIMPLIFIED (candidates: dropped/altered):
+    - "8:00 AM"
+    - "10:30 AM"
+    - "9:00 AM"
+    - "11:00 AM"
+    - "11:00 AM to 1:00 PM"
+  IN SIMPLIFIED, NOT IN ORIGINAL (candidates: added/paraphrase):
+    + "8:00 AM to 10:30 AM"
+    + "9:00 AM to 11:00 AM"
+
+## COUNT
+  IN ORIGINAL, NOT IN SIMPLIFIED (candidates: dropped/altered):
+    - "CLASSES VI–IX"
+    - "Classes VI"
+    - "Classes VIII"
+    - "Class IX"
+    - "Classes X"
+
+=== SUMMARY candidates: survived=5 dropped/alter=20 added=4 ===
+(adjudicate against FACTS-MANIFEST.md — paraphrases count as survived)
+############ n05-transport-revision ############
+
+## DATE
+  IN ORIGINAL, NOT IN SIMPLIFIED (candidates: dropped/altered):
+    - "20 January 2026"
+    - "28 January 2026"
+    - "1 February 2026"
+  IN SIMPLIFIED, NOT IN ORIGINAL (candidates: added/paraphrase):
+    + "28 January"
+    + "1 February"
+
+## TIME
+  IN ORIGINAL, NOT IN SIMPLIFIED (candidates: dropped/altered):
+    - "7:10 AM to 6:55 AM"
+    - "7:25 AM to 7:15 AM"
+    - "8:00 AM"
+    - "4:00 PM"
+  IN SIMPLIFIED, NOT IN ORIGINAL (candidates: added/paraphrase):
+    + "6:55 AM"
+    + "7:10 AM"
+    + "7:15 AM"
+    + "7:25 AM"
+    + "8:00 AM to 4:00 PM"
+
+## COUNT
+  IN ORIGINAL, NOT IN SIMPLIFIED (candidates: dropped/altered):
+    - "Quarter 2"
+
+=== SUMMARY candidates: survived=12 dropped/alter=8 added=7 ===
+(adjudicate against FACTS-MANIFEST.md — paraphrases count as survived)
+############ n06-library-week ############
+
+## DATE
+  IN ORIGINAL, NOT IN SIMPLIFIED (candidates: dropped/altered):
+    - "Monday, 23 February"
+    - "Friday"
+
+## TIME
+  IN ORIGINAL, NOT IN SIMPLIFIED (candidates: dropped/altered):
+    - "8:30 AM"
+    - "2:00 PM"
+  IN SIMPLIFIED, NOT IN ORIGINAL (candidates: added/paraphrase):
+    + "8:30 AM–2:00 PM"
+
+## COUNT
+  IN ORIGINAL, NOT IN SIMPLIFIED (candidates: dropped/altered):
+    - "2026
+
+Book"
+    - "up to 4 books"
+  IN SIMPLIFIED, NOT IN ORIGINAL (candidates: added/paraphrase):
+    + "4 books"
+
+=== SUMMARY candidates: survived=19 dropped/alter=6 added=2 ===
+(adjudicate against FACTS-MANIFEST.md — paraphrases count as survived)
+############ n07-winter-uniform ############
+
+## DATE
+  IN ORIGINAL, NOT IN SIMPLIFIED (candidates: dropped/altered):
+    - "27 December 2025"
+    - "5 January 2026"
+
+## TIME
+  IN ORIGINAL, NOT IN SIMPLIFIED (candidates: dropped/altered):
+    - "8:00 AM to 11:00 AM"
+  IN SIMPLIFIED, NOT IN ORIGINAL (candidates: added/paraphrase):
+    + "8 AM"
+    + "11 AM"
+
+=== SUMMARY candidates: survived=10 dropped/alter=3 added=2 ===
+(adjudicate against FACTS-MANIFEST.md — paraphrases count as survived)
+############ n08-science-exhibition ############
+
+## DATE
+  IN ORIGINAL, NOT IN SIMPLIFIED (candidates: dropped/altered):
+    - "16 January 2026"
+    - "31 January 2026"
+    - "3 February 2026"
+
+## TIME
+  IN ORIGINAL, NOT IN SIMPLIFIED (candidates: dropped/altered):
+    - "9:30 AM"
+    - "12:45 PM"
+    - "1:00 PM"
+
+## COUNT
+  IN ORIGINAL, NOT IN SIMPLIFIED (candidates: dropped/altered):
+    - "3 members"
+    - "5 teams"
+
+=== SUMMARY candidates: survived=12 dropped/alter=8 added=0 ===
+(adjudicate against FACTS-MANIFEST.md — paraphrases count as survived)
