@@ -23,6 +23,8 @@ kill test #2 fires → reconvene before building FactsStay.
 - F6: Rs. 38,700/- total (nearby total; treat as separate fact) — money
 - F7: HDFC BANK LTD online fee facility — anchor
 - F8: must specify child name, fee amount, transaction date, class admission no., remitter name — requirements
+- F9: payment due "by 31 March 2016" (source text reads "by31" — glued digits) — date/deadline
+- F10: holiday dates "Jan 26, 2027", "Jan 1, 2027", "Dec 25, 2026" (years ARE present in the source text) — dates
 
 ## n01b-term-fee (synthetic)
 - DUE Sat 10 January 2026 (Term 2 composite fee, Jan–June 2026) — date/deadline

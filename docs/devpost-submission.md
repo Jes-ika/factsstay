@@ -3,7 +3,7 @@
 Fill before submit: none left below except where marked [CHECK].
 
 ## Title
-FactsStay — simplify a school notice, prove nothing went missing
+FactsStay — simplify a school notice, see exactly what survived
 
 ## Tagline (short description)
 AI simplifies school notices for parents with limited English — then a code-built

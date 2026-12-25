@@ -20,21 +20,27 @@ notices to their families.
 A verified simplification pipeline. The model (GLM-5.3 via z.ai, low
 reasoning effort) rewrites the notice under a fact-preservation prompt; pure
 code extracts every money amount, date, time, duration, count and name from
-both versions (regex + normalizers: word-forms, Indian digit grouping, Roman
-numerals, date equivalence, time-range splitting); a deterministic matcher
-builds a ledger — KEPT / MISSING / CHANGED? / ADDED — with ambiguous pairs
-surfaced for human review, never auto-merged. If the first pass loses facts,
-one automatic repair round reinstates them from the ledger's missing list and
-re-verifies; the trace is shown in the UI. A degraded mode verifies any
-user-pasted simplification with zero model calls.
+both versions (regex + normalizers: Indian digit grouping, Roman numerals,
+date equivalence, time-range splitting, glued letter/digit splitting); a
+deterministic matcher builds a ledger — KEPT / MISSING / CHANGED? / ADDED —
+with ambiguous pairs surfaced for human review, never auto-merged. If the
+first pass loses facts, one automatic repair round reinstates them from the
+ledger's missing list and re-verifies; the trace is shown in the UI. A
+verify-only mode checks any user-pasted simplification against the original
+without calling the model at all.
 
 ## AI use
 The model writes text; code makes every judgment the product claims.
-"Nothing was lost" is established by deterministic comparison of extracted
-facts, not by the model's self-assessment. This split is load-bearing: the
-verifier is testable without the model (seeded-corruption eval: 86% overall,
-100% on value changes, 0 false alarms on clean pairs), and the repair loop is
-driven by the ledger's output.
+"Which detected values survived" is established by deterministic comparison
+of extracted facts, not by the model's self-assessment. This split is
+load-bearing: the verifier is testable without the model (seeded-corruption
+eval: 86% overall, 100% on value changes, 0 false alarms on genuinely clean
+pairs), and the repair loop is driven by the ledger's output. Disclosed
+limits of value-level checking: it does not catch swapped same-category
+values (tuition ↔ bus fee), negation flips ("not refundable" → "refundable"),
+deletion of one of two identical amounts, or additions of information the
+original never states — the app's banner says it certifies detected values,
+not meaning.
 
 ## Impact
 Turns "the chatbot probably kept the important bits" into a checkable claim.

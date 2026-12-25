@@ -29,9 +29,9 @@ That measurement is the product brief: the tool must not simplify better — it 
 
 1. **Simplify** — the model rewrites the notice under a fact-preservation prompt.
 2. **Extract** — pure code pulls every money amount, date, time, duration, count and name
-   from *both* versions (word-forms like "twelve", Indian digit grouping like 1,00,250,
-   Roman numerals like Class IX, date equivalence like "1 Feb 2026" == "1 Feb",
-   time-range splitting, quarter↔month matching).
+   from *both* versions (Indian digit grouping like 1,00,250, Roman numerals like Class IX,
+   date equivalence like "1 Feb 2026" == "1 Feb", time-range splitting, quarter↔month
+   matching, glued letter/digit pairs like "by31" split before matching).
 3. **Certify** — a ledger classifies each fact: **KEPT / MISSING / CHANGED? / ADDED**.
    Ambiguous pairs are surfaced for the human; nothing is silently merged or dropped.
 4. **Repair** — if the first pass loses facts, one automatic round reinstates exactly the
@@ -101,24 +101,26 @@ accuracy is measured against seeded sabotage below.
 
 ## Measured results
 
-**Two-arm comparison, hand-scored against the same 94-fact manifest** (full per-notice
+**Two-arm comparison, hand-scored against the same 86-fact manifest** (full per-notice
 detail in [`eval/arm-b-manifest-scored.md`](eval/arm-b-manifest-scored.md); same model,
 single shot per notice):
 
 | Arm | Manifest facts | Lost | Also |
 |---|---|---|---|
-| A: plain prompt ("Simplify this notice for a parent…") | 94 | **12 (13%)** | 1 meaning softening |
-| B: FactsStay pipeline (constrained + verify + auto-repair) | 94 | **1 (1.1%)** | 3 added years the original never stated |
+| A: plain prompt ("Simplify this notice for a parent…") | 86 | **12 (14%)** | 1 meaning softening |
+| B: FactsStay pipeline (constrained + verify + auto-repair) | 86 | **1 (1.2%)** | — |
 
 Arm B's single loss: in the one *real* circular, the source text reads "by31 March 2016"
 (glued digits), which blinded the original extractor to the day; the simplified output
 said "by March 2016". After an extraction fix (letters/digits are now split before
 matching), the ledger **flags that loss as `CHANGED? "31 March 2016" -> "March 2016"`** —
-the system surfaces its own pipeline error. The 3 additions are hallucinated years on
-holiday dates ("Jan 26" → "Jan 26, 2027"): information the original never stated, which
-value-level verification cannot judge. An earlier version of this table claimed
-"175/175 kept, 0 dropped"; it compared different fact vocabularies and scored one arm
-with its own regex — it was withdrawn, and the hand-scored table above replaces it.
+the system surfaces its own pipeline error. An earlier version of this table claimed
+"175/175 kept, 0 dropped" and scored Arm B with its own regex; it was invalid and is
+withdrawn. An interim claim that Arm B "hallucinated three years" on holiday dates was
+also wrong — the years ("Jan 26, 2027", "Jan 1, 2027", "Dec 25, 2026") are present in
+the source text, Arm B kept them faithfully, and the real defect was our extractor
+truncating "Jan 26, 2027" to "Jan 26"; that gap is fixed (month-day-year is now
+captured) and both sides now match on the full dates.
 
 Latency 5–11 s per notice; grade level typically drops ~7 → ~3–5.
 

@@ -85,6 +85,11 @@ export default function App() {
         </div>
         <textarea value={original} onChange={e => setOriginal(e.target.value)}
           placeholder="Paste the full notice here (min 40 chars)…" rows={12} />
+        <div className="pane-head" style={{ marginTop: 14 }}>
+          <label>Simplified version — paste your own to verify that exact text</label>
+        </div>
+        <textarea value={simplified} onChange={e => setSimplified(e.target.value)}
+          placeholder="Optional. Paste a simplification you already have (e.g., a chatbot's summary) — the verifier will check this exact text against the original above." rows={7} />
         <div className="btnrow">
           <button className="primary" onClick={handleCheck} disabled={busy || original.trim().length < 40}>
             {busy ? 'Checking…' : 'Simplify + verify'}
@@ -110,7 +115,7 @@ export default function App() {
             </div>
             <div>
               <h3>Simplified ({result.readability.after.words} words, grade {result.readability.after.grade})</h3>
-              <pre className="doc">{simplified}</pre>
+              <pre className="doc">{result.simplified}</pre>
             </div>
           </section>
 
@@ -135,7 +140,7 @@ export default function App() {
       )}
 
       <footer>
-        <p>Facts are extracted from your text by code, never by the model. The model only writes the simplified version; code decides what survived. Works fully offline for verification if you paste your own simplification.</p>
+        <p>Facts are extracted from your text by code, never by the model. The model only writes the simplified version; code decides what survived. Verifying your own pasted simplification runs without any AI call.</p>
       </footer>
     </div>
   );
