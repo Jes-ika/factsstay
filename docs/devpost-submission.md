@@ -29,9 +29,7 @@ https://github.com/Jes-ika/factsstay (public — confirm README renders, screens
 ## Screenshots to upload
 - docs/screenshot-full.png (full result view)
 - docs/screenshot-top.png
-- [OPTIONAL] one screenshot of the sabotage demo showing CHANGED? + MISSING rows
-  (record during video dry-run: paste n08, click verify-only on docs/demo/n08-sabotaged.txt
-  content, screenshot the red/amber ledger)
+- docs/screenshot-sabotage.png (sabotage demo: CHANGED? fee + 4 MISSING times, run live in the UI)
 
 ## "Anything reused" field
 Nothing. Corpus and evaluation infrastructure were built during the event.
