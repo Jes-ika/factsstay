@@ -23,8 +23,7 @@ impact / built-during-hackathon / nothing reused). Paste as-is.
 https://factsstay.vercel.app
 
 ## GitHub repo
-[CHECK] public repo URL (push factsstay/ as repo root; confirm README renders,
-screenshots visible, eval/ included, no .env committed)
+https://github.com/Jes-ika/factsstay (public — confirm README renders, screenshots visible, eval/ included)
 
 ## Screenshots to upload
 - docs/screenshot-full.png (full result view)
