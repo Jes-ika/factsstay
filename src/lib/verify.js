@@ -37,7 +37,11 @@ function valuesNear(a, b, cat) {
   if (na == null || nb == null) return false;
   const max = Math.max(Math.abs(na), Math.abs(nb));
   if (max === 0) return true;
-  if (cat === 'money') return Math.abs(na - nb) / max <= 0.6;
+  if (cat === 'money') {
+    // same-context amounts pair as CHANGED? even at large ratios — a 7.6x fee
+    // jump is a change to review, not a separate fact
+    return Math.abs(na - nb) / max <= 0.6 || contextOverlap(a, b);
+  }
   return Math.abs(na - nb) / max <= 0.5;
 }
 
@@ -169,7 +173,7 @@ export function buildLedger(originalText, simplifiedText) {
     for (let i = 0; i < addedNonTime.length; i++) {
       const a = addedNonTime[i];
       if (a.cat !== d.cat) continue;
-      let pairable = valuesNear({ raw: d.original }, a, d.cat);
+      let pairable = valuesNear({ raw: d.original, desc: d.desc }, a, d.cat);
       if (d.cat === 'date') {
         pairable = d.dateKey && a.dateKey
           && d.dateKey.md.split('-')[0] === a.dateKey.md.split('-')[0]
