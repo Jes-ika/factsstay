@@ -7,7 +7,7 @@ const key = readFileSync(new URL('../.env', import.meta.url), 'utf8').match(/^FS
 if (!key) { console.error('no key'); process.exit(1); }
 process.env.FS_LLM_API_KEY = key;
 
-const orig = readFileSync(new URL('../../killtest/notices/n08-science-exhibition.txt', import.meta.url), 'utf8');
+const orig = readFileSync(new URL('../eval/corpus/n08-science-exhibition.txt', import.meta.url), 'utf8');
 
 const req = { method: 'POST', body: { text: orig } };
 const res = {

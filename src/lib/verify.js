@@ -10,11 +10,11 @@
 //    context (including the fact's own words) match: "3 members" == "teams of 3"
 //  - CHANGED? pairs: same category, different value — surfaced for review,
 //    never silently merged
-import { extractFacts, numValue, datesCompatible } from './extract.js';
+import { extractFacts, normalize, numValue, datesCompatible } from './extract.js';
 
 function timeComponents(f) {
   const parts = f.raw.split(/\s+(?:to|until|till|–|-)\s+/i).map(p => p.trim()).filter(Boolean);
-  return parts.map(p => p.toLowerCase().replace(/\s+/g, ' '));
+  return parts.map(p => normalize(p)); // "9 AM" and "9:00 AM" become equal keys
 }
 
 // context overlap including the fact's own non-numeric tokens, so

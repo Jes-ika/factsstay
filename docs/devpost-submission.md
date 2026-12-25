@@ -6,8 +6,9 @@ Fill before submit: none left below except where marked [CHECK].
 FactsStay — simplify a school notice, prove nothing went missing
 
 ## Tagline (short description)
-AI simplifies school notices for parents with limited English — then a code-verified
-ledger proves every amount, date, time and name survived. Nothing lost, provably.
+AI simplifies school notices for parents with limited English — then a code-built
+ledger shows exactly which amounts, dates, times and names survived, and flags the
+ones that didn't. Values checked by code; meaning still yours to judge.
 
 ## Track
 Education

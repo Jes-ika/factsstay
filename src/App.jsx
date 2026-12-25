@@ -29,8 +29,7 @@ export default function App() {
       if (!r.ok) throw new Error(j.error || `HTTP ${r.status}`);
       setResult(j);
       if (j.simplified) setSimplified(j.simplified);
-      if (j.degraded) setVerifyOnly(true);
-    } catch (e) { setError(String(e.message || e)); }
+      if (j.degraded) setVerifyOnly(true);    } catch (e) { setError(String(e.message || e)); }
     finally { setBusy(false); }
   }
 
@@ -44,8 +43,7 @@ export default function App() {
       });
       const j = await r.json();
       if (!r.ok) throw new Error(j.error || `HTTP ${r.status}`);
-      setResult({ ...j, degraded: true });
-      setVerifyOnly(true);
+      setResult(j); // server returns verifyOnly: true; NOT forced degraded
     } catch (e) { setError(String(e.message || e)); }
     finally { setBusy(false); }
   }
@@ -59,16 +57,21 @@ export default function App() {
   }
 
   const s = result?.stats;
-  const banner = !result ? null
-    : s.dropped === 0 && s.changed === 0 ? { cls: 'banner-good', text: `All ${s.total} facts preserved — safe to send home.` }
-    : s.changed === 0 ? { cls: 'banner-warn', text: `${s.dropped} fact${s.dropped === 1 ? ' is' : 's are'} missing from the simplified version. Check the ledger.` }
+  const banner = !result || !s
+    ? null
+    : s.total === 0
+    ? { cls: 'banner-warn', text: 'No facts detected in this text — FactsStay can only certify detected values, not meaning. Read it yourself before relying on it.' }
+    : s.dropped === 0 && s.changed === 0
+    ? { cls: 'banner-good', text: `All ${s.total} detected facts found — the values survived. Meaning still deserves your own read.` }
+    : s.changed === 0
+    ? { cls: 'banner-warn', text: `${s.dropped} fact${s.dropped === 1 ? ' is' : 's are'} missing from the simplified version. Check the ledger.` }
     : { cls: 'banner-bad', text: `${s.changed} possible value change${s.changed === 1 ? '' : 's'} and ${s.dropped} missing fact${s.dropped === 1 ? '' : 's'}. Check the ledger before sending.` };
 
   return (
     <div className="wrap">
       <header>
         <h1>FactsStay</h1>
-        <p className="tag">Simplify a school notice. Then <em>prove</em> nothing important went missing.</p>
+        <p className="tag">Simplify a school notice. Then see exactly what survived — values checked by code, meaning still yours to judge.</p>
       </header>
 
       <section className="pane-col">

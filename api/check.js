@@ -53,6 +53,22 @@ export default async function handler(req, res) {
   if (text.trim().length < 40) return res.status(400).json({ error: 'Notice text too short (min 40 chars).' });
   if (text.length > 30000) return res.status(400).json({ error: 'Notice too long (max 30000 chars).' });
 
+  // Verify-only mode runs BEFORE any model call: if the user supplied a
+  // simplification, the ledger is computed for THAT text — never for a fresh
+  // model rewrite beside it.
+  const pasted = body.simplified ? sanitize(String(body.simplified)) : null;
+  if (pasted) {
+    const { ledger, stats } = buildLedger(text, pasted);
+    return res.status(200).json({
+      simplified: pasted,
+      ledger, stats,
+      readability: { before: readability(text), after: readability(pasted) },
+      trace: [],
+      degraded: false,
+      verifyOnly: true,
+    });
+  }
+
   const trace = [];
   try {
     let simplified = (await callLLM(`${SIMPLIFY_PROMPT}\n\nNotice:\n\n${text}`)).trim();
@@ -88,7 +104,9 @@ export default async function handler(req, res) {
       repaired: trace.some(t => t.stage === 'after-repair'),
     });
   } catch (e) {
-    // degraded mode: verification still works on a user-supplied simplification
+    // degraded mode: the model is down; verification still works on a
+    // user-supplied simplification — same shape as a normal response so the
+    // UI never renders undefined fields
     const pasted = body.simplified ? sanitize(String(body.simplified)) : null;
     const v = pasted ? buildLedger(text, pasted) : null;
     return res.status(200).json({
@@ -96,6 +114,7 @@ export default async function handler(req, res) {
       ledger: v?.ledger ?? null,
       stats: v?.stats ?? null,
       trace: [],
+      readability: { before: readability(text), after: pasted ? readability(pasted) : null },
       degraded: true,
       message: `AI simplify unavailable (${String(e.message).slice(0, 120)}). ${pasted ? 'Verified your pasted simplification instead.' : 'Paste your own simplified text to verify it.'}`,
     });

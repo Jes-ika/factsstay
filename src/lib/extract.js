@@ -29,6 +29,8 @@ export function normalize(raw) {
   s = s.replace(/[(){}\[\]"']/g, '');
   s = s.replace(/[,\s]/g, '').replace('/-', '');
   s = s.replace(/rs\./g, 'rs');
+  // "9 AM" == "9:00 AM": pad lone hours so both normalize to 9:00am
+  s = s.replace(/(?<![:\d])(\d{1,2})(am|pm)/g, (_, h, ap) => `${h}:00${ap}`);
   return s;
 }
 
@@ -76,10 +78,16 @@ export function datesCompatible(a, b) {
 }
 
 export function extractFacts(text) {
+  // split glued letter/digit pairs before matching: "by31 March 2016" hides
+  // its day from every \b\d pattern, and that exact bug let a lost deadline
+  // certify as KEPT. "Class12" -> "Class 12", "9am" -> "9 am".
+  const T = text
+    .replace(/([A-Za-z])(\d)/g, '$1 $2')
+    .replace(/(\d)([A-Za-z])/g, '$1 $2');
   const facts = [];
   for (const [cat, re] of PATTERNS) {
     const seen = new Set();
-    for (const m of text.matchAll(re)) {
+    for (const m of T.matchAll(re)) {
       const raw = m[0].trim();
       const key = normalize(raw);
       if (seen.has(cat + ':' + key)) continue;

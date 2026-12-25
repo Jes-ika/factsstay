@@ -18,7 +18,7 @@ mkdirSync(OUT, { recursive: true });
 
 const rows = [];
 for (const name of NOTICES) {
-  const orig = readFileSync(new URL(`../../killtest/notices/${name}.txt`, import.meta.url), 'utf8');
+  const orig = readFileSync(new URL(`../eval/corpus/${name}.txt`, import.meta.url), 'utf8');
   const req = { method: 'POST', body: { text: orig } };
   const res = { statusCode: 0, body: null, status(c) { this.statusCode = c; return this; }, json(o) { this.body = o; return this; } };
   const t0 = Date.now();
@@ -42,4 +42,4 @@ for (const name of NOTICES) {
 writeFileSync(new URL('./summary.json', OUT), JSON.stringify(rows, null, 2));
 const tot = rows.reduce((a, r) => ({ total: a.total + r.total, dropped: a.dropped + r.dropped, changed: a.changed + r.changed, added: a.added + r.added }), { total: 0, dropped: 0, changed: 0, added: 0 });
 console.log(`\nARM B TOTALS: ${tot.total} facts, dropped=${tot.dropped} changed=${tot.changed} added=${tot.added}`);
-console.log(`(Arm A plain-prompt totals for comparison: ~90 manifest facts, ~11 dropped + 1 soft change — see killtest/notices/SCORE-RESULTS.txt)`);
+console.log(`(Arm A plain-prompt totals for comparison: ~90 manifest facts, ~11 dropped + 1 soft change — see eval/corpus/SCORE-RESULTS.txt)`);

@@ -50,9 +50,14 @@ function detectDrop(orig, corrupted, factRaw) {
 
 function detectAlter(orig, corrupted, factRaw, newValue) {
   const { ledger } = buildLedger(orig, corrupted);
+  const nf = normalize(factRaw);
+  const nv = normalize(newValue ?? '');
   return ledger.some(l =>
-    (l.tier === 'changed' && (normalize(l.original ?? '') === normalize(factRaw) || (l.simplified ?? '').includes(newValue.replace(/\s/g, '').slice(0, 6)))) ||
-    (l.tier === 'dropped' && normalize(l.original ?? '') === normalize(factRaw))
+    (l.tier === 'changed' && (
+      normalize(l.original ?? '').includes(nf) || nf.includes(normalize(l.original ?? '')) ||
+      (nv && normalize(l.simplified ?? '').includes(nv.slice(0, 6)))
+    )) ||
+    (l.tier === 'dropped' && normalize(l.original ?? '') === nf)
   );
 }
 
@@ -62,7 +67,7 @@ const byKind = { alter: { n: 0, caught: 0 }, drop: { n: 0, caught: 0 } };
 const faByNotice = [];
 
 for (const name of NOTICES) {
-  const orig = readFileSync(new URL(`../../killtest/notices/${name}.txt`, import.meta.url), 'utf8');
+  const orig = readFileSync(new URL(`../eval/corpus/${name}.txt`, import.meta.url), 'utf8');
   const simp = readFileSync(new URL(`../eval/factsstay-arm/${name}.txt`, import.meta.url), 'utf8');
 
   // false alarms on the clean pair

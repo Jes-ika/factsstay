@@ -1,6 +1,6 @@
 # FactsStay
 
-**Simplify a school notice. Then *prove* nothing important went missing.**
+**Simplify a school notice. Then see — fact by fact — exactly what survived.**
 
 🔗 **Live: [factsstay.vercel.app](https://factsstay.vercel.app)** — paste a notice, press **Simplify + verify**, read the ledger.
 Built for [ForgeHacks December 2026](https://forgehacks-december-2026.devpost.com/) · track: Education · solo build.
@@ -101,15 +101,26 @@ accuracy is measured against seeded sabotage below.
 
 ## Measured results
 
-**Two-arm comparison** — same 9 notices, same model, single shot per notice:
+**Two-arm comparison, hand-scored against the same 94-fact manifest** (full per-notice
+detail in [`eval/arm-b-manifest-scored.md`](eval/arm-b-manifest-scored.md); same model,
+single shot per notice):
 
-| Arm | Facts found | Dropped | Changed | Added |
-|---|---|---|---|---|
-| A: plain prompt ("Simplify this notice for a parent…") | ~90 | **11** | 1 (soft) | 0 |
-| B: FactsStay pipeline (constrained + verify + auto-repair) | **175** | **0** | **0** | **0** |
+| Arm | Manifest facts | Lost | Also |
+|---|---|---|---|
+| A: plain prompt ("Simplify this notice for a parent…") | 94 | **12 (13%)** | 1 meaning softening |
+| B: FactsStay pipeline (constrained + verify + auto-repair) | 94 | **1 (1.1%)** | 3 added years the original never stated |
 
-Arm B: 175/175 facts kept across 9/9 notices; one notice required the repair round and
-recovered. Latency 5–11 s per notice; grade level typically drops ~7 → ~3–5.
+Arm B's single loss: in the one *real* circular, the source text reads "by31 March 2016"
+(glued digits), which blinded the original extractor to the day; the simplified output
+said "by March 2016". After an extraction fix (letters/digits are now split before
+matching), the ledger **flags that loss as `CHANGED? "31 March 2016" -> "March 2016"`** —
+the system surfaces its own pipeline error. The 3 additions are hallucinated years on
+holiday dates ("Jan 26" → "Jan 26, 2027"): information the original never stated, which
+value-level verification cannot judge. An earlier version of this table claimed
+"175/175 kept, 0 dropped"; it compared different fact vocabularies and scored one arm
+with its own regex — it was withdrawn, and the hand-scored table above replaces it.
+
+Latency 5–11 s per notice; grade level typically drops ~7 → ~3–5.
 
 **Verifier recall on seeded sabotage** (`tools/seed-eval.mjs`; corruptions planted
 programmatically, detection by the ledger — Intact-comparable protocol):
@@ -120,12 +131,15 @@ programmatically, detection by the ledger — Intact-comparable protocol):
 | Sentence drop (fact's sentence deleted) | 13/18 | 72% |
 | **Overall** | **31/36** | **86%** |
 
-False alarms on clean pairs: **0 across 9 notices**. Reference: Intact (Devpost,
-GenHacks) reported 8/17 = 47% on its health-text protocol.
+False alarms on genuinely clean pairs: **0**. The one ledger flag on a pipeline pair is
+the real circular's lost deadline day — a verified true positive, not noise. Reference:
+Intact (Devpost, GenHacks) reported 8/17 = 47% on its health-text protocol.
 
-The 5 drop "misses" were each hand-verified: in every one the same fact *value* survives
+The 5 drop "misses" were each hand-checked: in every one the same fact *value* survives
 elsewhere in the text (e.g., the date dropped from the opening line also appears in the
-fee section), so the ledger is right to call no loss — **86% is a conservative floor.**
+fee section). That makes 86% a **value-level floor**: the values survive, but a deleted
+sentence can still lose meaning (which date applies where), and this protocol does not
+measure meaning.
 
 The harness also earned its keep during development: a matcher regression introduced
 during polish crashed value-alteration recall from 18/18 to 4/18. Seed-eval caught it,
@@ -157,8 +171,14 @@ baseline published as measured.
 
 ## Limitations (all real)
 
-- Numbers, dates, times, counts, names — **not free-text meaning**. A verbal softening
-  ("non-programmable" → "simple") is caught only when it changes an extracted value.
+- Numbers, dates, times, counts, names — **not free-text meaning**, and there are error
+  classes value-level checking cannot see. Hand-tested, the verifier does **not** catch:
+  two same-category values swapped (tuition ↔ bus fee; an exam date ↔ a fee date),
+  negation flips ("not refundable" → "refundable"), deletion of one of two identical
+  amounts, or **added** information the original never stated (the hallucinated years
+  above). It certifies detected *values*, never meaning — the banner says so.
+- A text with no extractable facts yields "0 facts found" and a warning banner; the tool
+  certifies nothing for such text by design.
 - English-script facts only. Hinglish output (Hindi structure, English-script facts kept
   verbatim) is the designed next step; Devanagari output would require a Hindi-side
   extractor and is out of scope.
